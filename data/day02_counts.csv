@@ -1,0 +1,44 @@
+count_id,metric,value,derived_from,how,date_derived,derived_by
+C01,"events in Lagos, 15 Dec 2026 to 2 Jan 2027",237,events.csv (in_scope=yes),distinct series_id,2026-12-08,Claude
+C02,event rows (event-days),274,events.csv (in_scope=yes),rows,2026-12-08,Claude
+N2026-12-15,events on 2026-12-15,8,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-16,events on 2026-12-16,6,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-17,events on 2026-12-17,6,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-18,events on 2026-12-18,28,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-19,events on 2026-12-19,52,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-20,events on 2026-12-20,38,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-21,events on 2026-12-21,5,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-22,events on 2026-12-22,5,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-23,events on 2026-12-23,14,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-24,events on 2026-12-24,12,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-25,events on 2026-12-25,7,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-26,events on 2026-12-26,25,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-27,events on 2026-12-27,18,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-28,events on 2026-12-28,12,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-29,events on 2026-12-29,5,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-30,events on 2026-12-30,7,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2026-12-31,events on 2026-12-31,5,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2027-01-01,events on 2027-01-01,3,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+N2027-01-02,events on 2027-01-02,3,events.csv (in_scope=yes),distinct series_id with a row on that date,2026-12-08,Claude
+C03,events 18-20 Dec 2026,112,events.csv (in_scope=yes),distinct series_id across the three dates,2026-12-08,Claude
+C04,share of season in 18-20 Dec,47%,events.csv (in_scope=yes),C03/C01,2026-12-08,Claude
+A-Island,events by area: Island,151,events.csv (in_scope=yes),area of first row; Claude's classification from map pin or venue name,2026-12-08,Claude
+A-Mainland,events by area: Mainland,54,events.csv (in_scope=yes),area of first row; Claude's classification from map pin or venue name,2026-12-08,Claude
+A-Badagry/Epe/beaches,events by area: Badagry/Epe/beaches,19,events.csv (in_scope=yes),area of first row; Claude's classification from map pin or venue name,2026-12-08,Claude
+A-Unknown,events by area: Unknown,13,events.csv (in_scope=yes),area of first row; Claude's classification from map pin or venue name,2026-12-08,Claude
+T-party,events by type: party,120,events.csv (in_scope=yes),event_type of first row; Claude's keyword classification,2026-12-08,Claude
+T-concert,events by type: concert,49,events.csv (in_scope=yes),event_type of first row; Claude's keyword classification,2026-12-08,Claude
+T-workshop/class,events by type: workshop/class,20,events.csv (in_scope=yes),event_type of first row; Claude's keyword classification,2026-12-08,Claude
+T-festival,events by type: festival,18,events.csv (in_scope=yes),event_type of first row; Claude's keyword classification,2026-12-08,Claude
+T-market/pop-up,events by type: market/pop-up,11,events.csv (in_scope=yes),event_type of first row; Claude's keyword classification,2026-12-08,Claude
+T-theatre/comedy/film,events by type: theatre/comedy/film,9,events.csv (in_scope=yes),event_type of first row; Claude's keyword classification,2026-12-08,Claude
+T-food/dining,events by type: food/dining,6,events.csv (in_scope=yes),event_type of first row; Claude's keyword classification,2026-12-08,Claude
+T-culture,events by type: culture,3,events.csv (in_scope=yes),event_type of first row; Claude's keyword classification,2026-12-08,Claude
+T-wellness,events by type: wellness,1,events.csv (in_scope=yes),event_type of first row; Claude's keyword classification,2026-12-08,Claude
+L-tix_africa,events by source layer: tix_africa,181,events.csv (in_scope=yes),headline = state calendar/press/DOT Tix; tix_africa = Tix Africa listing,2026-12-08,Claude
+L-headline,events by source layer: headline,56,events.csv (in_scope=yes),headline = state calendar/press/DOT Tix; tix_africa = Tix Africa listing,2026-12-08,Claude
+P-paid,Tix Africa events: paid,156,events.csv (in_scope=yes),from-price 0 = free,2026-12-08,Claude
+P-free,Tix Africa events: free,25,events.csv (in_scope=yes),from-price 0 = free,2026-12-08,Claude
+X01,Tix Africa listings with unverified Lagos location (excluded),17,events.csv (in_scope=yes),rows,2026-12-08,Claude
+X02,rows excluded by scope rule,30,events.csv (in_scope=yes),rows; reasons in in_scope column,2026-12-08,Claude
+X03,Tix Africa Nigeria listings read for the window,370,events.csv (in_scope=yes),rows in raw_tix_africa_listing.txt,2026-12-08,Claude
