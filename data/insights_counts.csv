@@ -1,0 +1,140 @@
+count_id,metric,value,derived_from,how,date_derived,derived_by
+I4-00,basis,"Tix Africa events, one per series, lowest listed price; sold-out listings with no price excluded","events.csv, ticket_tiers.csv",,2026-12-09,Claude
+I4-Island-n,Island: Tix Africa events,99,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Island-priced,Island: events with a listed price (incl. free),93,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Island-free,Island: free events,11,"events.csv, ticket_tiers.csv",price 0,2026-12-09,Claude
+I4-Island-paid-n,Island: paid events with price,82,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Island-median,Island: median lowest paid price (NGN),21025,"events.csv, ticket_tiers.csv",median,2026-12-09,Claude
+I4-Island-q1,Island: 25th percentile (NGN),10900,"events.csv, ticket_tiers.csv",quartile,2026-12-09,Claude
+I4-Island-q3,Island: 75th percentile (NGN),35725,"events.csv, ticket_tiers.csv",quartile,2026-12-09,Claude
+I4-Island-u10k,"Island: paid events under NGN 10,000",13,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Island-o30k,"Island: paid events at NGN 30,000 or more",29,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Mainland-n,Mainland: Tix Africa events,53,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Mainland-priced,Mainland: events with a listed price (incl. free),52,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Mainland-free,Mainland: free events,13,"events.csv, ticket_tiers.csv",price 0,2026-12-09,Claude
+I4-Mainland-paid-n,Mainland: paid events with price,39,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Mainland-median,Mainland: median lowest paid price (NGN),5500,"events.csv, ticket_tiers.csv",median,2026-12-09,Claude
+I4-Mainland-q1,Mainland: 25th percentile (NGN),5000,"events.csv, ticket_tiers.csv",quartile,2026-12-09,Claude
+I4-Mainland-q3,Mainland: 75th percentile (NGN),10900,"events.csv, ticket_tiers.csv",quartile,2026-12-09,Claude
+I4-Mainland-u10k,"Mainland: paid events under NGN 10,000",27,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Mainland-o30k,"Mainland: paid events at NGN 30,000 or more",3,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Badagry-n,Badagry/Epe/beaches: Tix Africa events,15,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Badagry-priced,Badagry/Epe/beaches: events with a listed price (incl. free),15,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Badagry-free,Badagry/Epe/beaches: free events,1,"events.csv, ticket_tiers.csv",price 0,2026-12-09,Claude
+I4-Badagry-paid-n,Badagry/Epe/beaches: paid events with price,14,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Badagry-median,Badagry/Epe/beaches: median lowest paid price (NGN),22500,"events.csv, ticket_tiers.csv",median,2026-12-09,Claude
+I4-Badagry-q1,Badagry/Epe/beaches: 25th percentile (NGN),8020,"events.csv, ticket_tiers.csv",quartile,2026-12-09,Claude
+I4-Badagry-q3,Badagry/Epe/beaches: 75th percentile (NGN),34390,"events.csv, ticket_tiers.csv",quartile,2026-12-09,Claude
+I4-Badagry-u10k,"Badagry/Epe/beaches: paid events under NGN 10,000",4,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-Badagry-o30k,"Badagry/Epe/beaches: paid events at NGN 30,000 or more",4,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I4-ratio,Island median / Mainland median,3.8,"events.csv, ticket_tiers.csv",ratio of medians,2026-12-09,Claude
+I4-party-Island,"Island: median lowest price, parties only (NGN)",13060,"events.csv, ticket_tiers.csv",n=46,2026-12-09,Claude
+I4-party-Mainland,"Mainland: median lowest price, parties only (NGN)",5500,"events.csv, ticket_tiers.csv",n=26,2026-12-09,Claude
+I5-n,Tix Africa events with a listed start time,180,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day,start 05:00-16:59 (daytime),73,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-eve,start 17:00-20:59 (evening),67,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-late,start 21:00-04:59 (late),40,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-share,daytime share,41%,"events.csv, ticket_tiers.csv",I5-day/I5-n,2026-12-09,Claude
+I5-late-share,late share,22%,"events.csv, ticket_tiers.csv",I5-late/I5-n,2026-12-09,Claude
+I5-h00,events starting at 00:00-00:59,0,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h01,events starting at 01:00-01:59,0,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h02,events starting at 02:00-02:59,2,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h03,events starting at 03:00-03:59,0,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h04,events starting at 04:00-04:59,0,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h05,events starting at 05:00-05:59,0,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h06,events starting at 06:00-06:59,0,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h07,events starting at 07:00-07:59,1,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h08,events starting at 08:00-08:59,1,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h09,events starting at 09:00-09:59,5,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h10,events starting at 10:00-10:59,5,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h11,events starting at 11:00-11:59,2,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h12,events starting at 12:00-12:59,17,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h13,events starting at 13:00-13:59,4,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h14,events starting at 14:00-14:59,16,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h15,events starting at 15:00-15:59,8,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h16,events starting at 16:00-16:59,14,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h17,events starting at 17:00-17:59,16,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h18,events starting at 18:00-18:59,19,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h19,events starting at 19:00-19:59,15,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h20,events starting at 20:00-20:59,17,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h21,events starting at 21:00-21:59,18,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h22,events starting at 22:00-22:59,18,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-h23,events starting at 23:00-23:59,2,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-median,day events: median lowest paid price (NGN),27100,"events.csv, ticket_tiers.csv",n=58,2026-12-09,Claude
+I5-day-type-party,day events by type: party,34,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-type-workshop/class,day events by type: workshop/class,20,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-type-market/pop-up,day events by type: market/pop-up,8,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-type-concert,day events by type: concert,3,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-late-median,late events: median lowest paid price (NGN),10900,"events.csv, ticket_tiers.csv",n=31,2026-12-09,Claude
+I5-late-type-party,late events by type: party,32,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-late-type-food/dining,late events by type: food/dining,2,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-late-type-theatre/comedy/film,late events by type: theatre/comedy/film,2,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-late-type-concert,late events by type: concert,2,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-Sat,daytime events on Sat,32,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-Fri,daytime events on Fri,10,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-Sun,daytime events on Sun,15,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-Mon,daytime events on Mon,5,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-Thu,daytime events on Thu,4,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-Wed,daytime events on Wed,5,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I5-day-Tue,daytime events on Tue,2,"events.csv, ticket_tiers.csv",count,2026-12-09,Claude
+I6-all-2026-12-15,all events on 2026-12-15,8,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-15,headline events on 2026-12-15,2,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-16,all events on 2026-12-16,6,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-16,headline events on 2026-12-16,1,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-17,all events on 2026-12-17,6,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-17,headline events on 2026-12-17,2,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-18,all events on 2026-12-18,27,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-18,headline events on 2026-12-18,4,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-19,all events on 2026-12-19,52,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-19,headline events on 2026-12-19,9,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-20,all events on 2026-12-20,38,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-20,headline events on 2026-12-20,13,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-21,all events on 2026-12-21,5,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-21,headline events on 2026-12-21,4,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-22,all events on 2026-12-22,5,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-22,headline events on 2026-12-22,2,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-23,all events on 2026-12-23,14,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-23,headline events on 2026-12-23,6,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-24,all events on 2026-12-24,12,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-24,headline events on 2026-12-24,3,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-25,all events on 2026-12-25,7,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-25,headline events on 2026-12-25,4,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-26,all events on 2026-12-26,25,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-26,headline events on 2026-12-26,4,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-27,all events on 2026-12-27,18,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-27,headline events on 2026-12-27,3,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-28,all events on 2026-12-28,12,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-28,headline events on 2026-12-28,3,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-29,all events on 2026-12-29,5,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-29,headline events on 2026-12-29,3,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-30,all events on 2026-12-30,7,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-30,headline events on 2026-12-30,4,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2026-12-31,all events on 2026-12-31,5,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2026-12-31,headline events on 2026-12-31,4,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2027-01-01,all events on 2027-01-01,3,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2027-01-01,headline events on 2027-01-01,1,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-all-2027-01-02,all events on 2027-01-02,3,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-head-2027-01-02,headline events on 2027-01-02,1,"events.csv, ticket_tiers.csv",distinct series,2026-12-09,Claude
+I6-quiet,nights with 5 or fewer events,6,"events.csv, ticket_tiers.csv","2026-12-21, 2026-12-22, 2026-12-29, 2026-12-31, 2027-01-01, 2027-01-02",2026-12-09,Claude
+I6-median,median events per night,7,"events.csv, ticket_tiers.csv",19 nights,2026-12-09,Claude
+I7-total,"Tix Africa Nigeria listings, 15 Dec 2026 - 2 Jan 2027",370,"events.csv, ticket_tiers.csv","rows in raw_tix_africa_listing.txt (all listings, before scope rules)",2026-12-09,Claude
+I7-Lagos,listings in Lagos,218,"events.csv, ticket_tiers.csv","map pin, else venue/name keywords",2026-12-09,Claude
+I7-Other Nigerian cities,listings in Other Nigerian cities,82,"events.csv, ticket_tiers.csv","map pin, else venue/name keywords",2026-12-09,Claude
+I7-Location not confirmed,listings in Location not confirmed,30,"events.csv, ticket_tiers.csv","map pin, else venue/name keywords",2026-12-09,Claude
+I7-Abuja,listings in Abuja,16,"events.csv, ticket_tiers.csv","map pin, else venue/name keywords",2026-12-09,Claude
+I7-Online,listings in Online,9,"events.csv, ticket_tiers.csv","map pin, else venue/name keywords",2026-12-09,Claude
+I7-Ibadan,listings in Ibadan,8,"events.csv, ticket_tiers.csv","map pin, else venue/name keywords",2026-12-09,Claude
+I7-Port Harcourt,listings in Port Harcourt,6,"events.csv, ticket_tiers.csv","map pin, else venue/name keywords",2026-12-09,Claude
+I7-Enugu,listings in Enugu,1,"events.csv, ticket_tiers.csv","map pin, else venue/name keywords",2026-12-09,Claude
+I7-lagos-share,Lagos share of Nigerian listings,59%,"events.csv, ticket_tiers.csv",I7-Lagos/I7-total,2026-12-09,Claude
+I8-tiers,DOT Tix tiers tracked,38,"events.csv, ticket_tiers.csv","price_snapshots.csv, 2026-12-09",2026-12-09,Claude
+I8-events,DOT Tix events tracked,10,"events.csv, ticket_tiers.csv",,2026-12-09,Claude
+I8-soldout,tiers already sold out,4,"events.csv, ticket_tiers.csv","Detty December Fest ft. Summer Walker and Fridayy: Early Bird N30,000; DJ Tunez & Friends, Christmas Eve Special: Early Bird N10,000; Ms Lauryn Hill with YG Marley and Zion Marley: Early Bird Wave II N30,000; Detty December Fest ft. Young Thug: Early Bird N30,000",2026-12-09,Claude
+I8-changes,"tier price or status changes, 8 to 9 Dec",0,"events.csv, ticket_tiers.csv",compare snapshots,2026-12-09,Claude
+I8-ga-min,"lowest General Access price, DOT Tix (NGN)",25000,"events.csv, ticket_tiers.csv",,2026-12-09,Claude
+I8-ga-max,"highest General Access price, DOT Tix (NGN)",50000,"events.csv, ticket_tiers.csv",,2026-12-09,Claude
+I8-jump-H052,Detty December Fest ft. Summer Walker and Fridayy: sold-out Early Bird to General Access,"N30,000 to N50,000 (+67%)","events.csv, ticket_tiers.csv",price step,2026-12-09,Claude
+I8-jump-H044,"DJ Tunez & Friends, Christmas Eve Special: sold-out Early Bird to General Access","N10,000 to N25,000 (+150%)","events.csv, ticket_tiers.csv",price step,2026-12-09,Claude
+I8-jump-H033,Ms Lauryn Hill with YG Marley and Zion Marley: sold-out Early Bird Wave II to General Access,"N30,000 to N50,000 (+67%)","events.csv, ticket_tiers.csv",price step,2026-12-09,Claude
+I8-jump-H053,Detty December Fest ft. Young Thug: sold-out Early Bird to General Access,"N30,000 to N50,000 (+67%)","events.csv, ticket_tiers.csv",price step,2026-12-09,Claude
+I8-tix-soldout,Tix Africa in-scope events already showing Sold Out on 8 Dec,10,"events.csv, ticket_tiers.csv",from (listing) tier sold_out=Y,2026-12-09,Claude

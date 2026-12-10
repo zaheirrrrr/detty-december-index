@@ -1,0 +1,27 @@
+venue,lat,lng,precision,source,source_url,date_recorded,recorded_by,notes
+Agege Stadium,6.6235,3.3301,venue,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,
+Detty December Village; Ilubirin,6.4632,3.3988,area,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,pin for Ilubirin; the village sits there per lists.ng
+Detty December Village (venue shown as map pin),6.4632,3.3988,area,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,DOT Tix shows only a map pin; assumed Detty December Village
+Harbour Point; Victoria Island,6.4216,3.4094,venue,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,
+Hard Rock Cafe; Oniru,6.4230,3.4446,venue,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,
+Lagos Marriott Hotel,6.5850,3.3493,venue,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,Marriott Ikeja
+Orange Island,6.4730,3.4900,venue,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,
+Tafawa Balewa Square,6.4471,3.4015,venue,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,
+Eko Convention Centre,6.4271,3.4303,venue,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,pin for Eko Hotel; the convention centre is on the same site
+National Theatre (Wole Soyinka Centre); Iganmu,6.4765,3.3695,venue,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,National Arts Theatre
+The Oasis Ground; Victoria Island,6.4392,3.4056,street,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,street-level pin (Ahmadu Bello Way); lists.ng gives Coastal Road VI
+Padel X; Ikoyi,6.4523,3.4281,area,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,Ikoyi area pin
+Zuma Lagos,6.4300,3.4260,area,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,Victoria Island area pin
+BGS Stadium; Badagry,6.4393,2.9060,area,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,Badagry town pin
+Ajido; Badagry,6.4393,2.9060,area,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,Badagry town pin; Nominatim had no match for Ajido
+B Event Centre; Ikeja,6.6016,3.3516,area,OpenStreetMap Nominatim,https://nominatim.openstreetmap.org,2026-12-09,Claude,Ikeja area pin
+J. Randle Centre; Onikan,6.4434,3.4014,street,Tix Africa map pin (MUSON Centre),https://tix.africa/discover/firestarterthemusical,2026-12-09,Claude,DOT Tix says MUSON is beside the J. Randle Centre
+Amore Gardens; Lekki,6.4487,3.4825,venue,Tix Africa map pin,https://tix.africa/discover/reset-sweat-2-0,2026-12-09,Claude,
+Balmoral Convention Centre; Victoria Island,6.4297,3.4086,venue,Tix Africa map pin,https://tix.africa/discover/dsr,2026-12-09,Claude,
+Ilashe Beach,6.4052,3.2049,venue,Tix Africa map pin,https://tix.africa/discover/terra-firma,2026-12-09,Claude,
+Tarkwa Bay Beach,6.4006,3.3956,venue,Tix Africa map pin,https://tix.africa/discover/waves-after-dark,2026-12-09,Claude,
+Voda Beach Club,6.4229,3.4828,venue,Tix Africa map pin,https://tix.africa/discover/pm2am-x-afrofete-tropicana,2026-12-09,Claude,
+La Madison; Lekki,6.4245,3.4610,venue,Tix Africa map pin (La Madison Place),https://tix.africa/discover/thirstynalia-2026,2026-12-09,Claude,
+Lekki Coliseum,6.4478,3.4723,area,Tix Africa area pin (Lekki Phase 1),https://tix.africa/discover/obi-a-e,2026-12-09,Claude,no venue pin found; Lekki Phase 1 area pin
+Leisure Park Event Centre; Lekki,6.4478,3.4723,area,Tix Africa area pin (Lekki Phase 1),https://tix.africa/discover/obi-a-e,2026-12-09,Claude,no venue pin found; Lekki Phase 1 area pin
+Lagos (island); Eti-Osa,6.4478,3.4723,area,Tix Africa area pin (Lekki Phase 1),https://tix.africa/discover/obi-a-e,2026-12-09,Claude,DOT Tix gives only Eti-Osa

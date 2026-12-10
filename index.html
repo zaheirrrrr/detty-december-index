@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Detty December Index: Lagos events planner</title>
+<meta name="description" content="Every public event in Lagos from 15 December 2026 to 2 January 2027, on a map, by night and by budget. Free, from public data.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<style>
+:root{
+  --ink:#1d1b16;--ink2:#5a554b;--ink3:#8a8478;--line:#e4dfd3;--paper:#faf7f0;--card:#ffffff;
+  --accent:#c2410c;--accent-soft:#fde7d9;--green:#2f6f4f;--blue:#2b5b84;--gold:#a8741a;--plum:#7a3b69;--teal:#2a7d7b;--grey:#77736b;
+  --r:10px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 8px}
+.kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:6px 0 8px;letter-spacing:-.01em}
+.lede{color:var(--ink2);max-width:760px;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;min-width:150px}
+.stat b{display:block;font-size:24px;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:12.5px;color:var(--ink2)}
+nav.tabs{display:flex;gap:6px;margin:18px 0 0;border-bottom:1px solid var(--line)}
+nav.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 12px;font:inherit;font-weight:600;color:var(--ink2);cursor:pointer}
+nav.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+section.panel{display:none;padding:18px 0 40px}
+section.panel.on{display:block}
+.controls{display:grid;grid-template-columns:2fr 1.5fr 1fr 1fr;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.ctl label{display:block;font-size:12px;font-weight:700;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.ctl .val{font-weight:700;font-variant-numeric:tabular-nums}
+.ctl select{width:100%;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.small{font-size:12.5px;color:var(--ink2)}
+.nights{margin:14px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px 6px}
+.nights svg{width:100%;height:120px;display:block}
+.nights .bar{cursor:pointer}
+.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin-top:14px}
+#map{height:620px;border-radius:var(--r);border:1px solid var(--line);background:#e9e4d8}
+.list{background:var(--card);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;height:620px}
+.list-head{padding:12px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.list-head b{font-variant-numeric:tabular-nums}
+.btn{border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:8px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:#fff;color:var(--ink)}
+.items{overflow:auto;padding:4px 0}
+.ev{padding:10px 14px;border-bottom:1px solid var(--line)}
+.ev:last-child{border-bottom:0}
+.ev h3{font-size:14.5px;margin:0 0 2px;line-height:1.3}
+.ev .meta{font-size:13px;color:var(--ink2)}
+.ev .price{font-weight:700;font-variant-numeric:tabular-nums}
+.ev .links{margin-top:4px;font-size:12.5px;display:flex;gap:12px}
+.ev .links a,.ev .links button{color:var(--accent);background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:underline}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;color:#fff;vertical-align:1px;margin-right:4px}
+.empty{padding:30px 14px;color:var(--ink2)}
+.note{font-size:12.5px;color:var(--ink2);margin-top:10px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--ink2);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+.sub{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.sub h3{margin:0 0 4px;font-size:15px}
+.sub .row{margin-top:8px}
+.finding{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin-bottom:16px}
+.finding .num{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.finding h2{font-size:21px;margin:4px 0 10px;line-height:1.25}
+.finding .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.finding ul{margin:0;padding-left:18px}
+.finding li{margin:4px 0}
+.read{background:var(--accent-soft);border-radius:8px;padding:10px 12px;margin-top:10px;font-size:14px}
+.caveat{font-size:12.5px;color:var(--ink2);margin-top:8px}
+.src{font-size:11.5px;color:var(--ink3);margin-top:6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.chart svg{width:100%;display:block}
+table.mini{border-collapse:collapse;width:100%;font-size:13.5px}
+table.mini td,table.mini th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+table.mini td.n{text-align:right;font-variant-numeric:tabular-nums}
+.method{max-width:820px}
+.method h2{font-size:20px;margin:22px 0 6px}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--ink2);font-size:13px}
+.leaflet-popup-content{font:13px/1.45 system-ui,sans-serif;max-height:260px;overflow:auto}
+.leaflet-popup-content h4{margin:0 0 4px;font-size:13.5px}
+.pop-ev{margin:0 0 8px}
+@media (max-width:960px){
+  .controls{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:1fr}
+  #map{height:420px}
+  .list{height:auto;max-height:640px}
+  .finding .cols{grid-template-columns:1fr}
+}
+@media (max-width:560px){.controls{grid-template-columns:1fr}.stats{display:grid;grid-template-columns:1fr 1fr}.stat{min-width:0}.stat b{font-size:19px}nav.tabs{overflow-x:auto}nav.tabs button{white-space:nowrap}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">The Detty December Index · Lagos 2026</div>
+  <h1>Every public event in Lagos, 15 December 2026 to 2 January 2027</h1>
+  <p class="lede">Pick a night and a budget, see what's on and where, and save it to your calendar. Built from public listings recorded on <span id="asof"></span>. Free to use.</p>
+  <div class="stats" id="stats"></div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="plan">Planner</button>
+    <button role="tab" aria-selected="false" data-tab="cal">Calendars</button>
+    <button role="tab" aria-selected="false" data-tab="notes">Analyst notes</button>
+    <button role="tab" aria-selected="false" data-tab="method">Method and sources</button>
+  </nav>
+</header>
+
+<section class="panel on" id="plan">
+  <div class="controls">
+    <div class="ctl">
+      <label for="night">Night</label>
+      <input type="range" id="night" min="0" max="18" value="4">
+      <div class="row" style="justify-content:space-between"><span class="val" id="nightLabel"></span><button class="chip" id="allNights" aria-pressed="false">All 19 nights</button></div>
+    </div>
+    <div class="ctl">
+      <label for="budget">Budget per person</label>
+      <input type="range" id="budget" min="0" max="31" value="31">
+      <div class="row" style="justify-content:space-between"><span class="val" id="budgetLabel"></span>
+        <span class="row"><input type="checkbox" id="unknown" checked><label for="unknown" class="small" style="text-transform:none;letter-spacing:0;font-weight:400;margin:0">include no published price</label></span></div>
+    </div>
+    <div class="ctl">
+      <label for="area">Area</label>
+      <select id="area"><option value="">All areas</option><option>Island</option><option>Mainland</option><option value="Badagry/Epe/beaches">Beaches, Badagry, Epe</option><option>Unknown</option></select>
+    </div>
+    <div class="ctl">
+      <label for="type">Type</label>
+      <select id="type"><option value="">All types</option></select>
+    </div>
+  </div>
+
+  <div class="nights">
+    <div class="row" style="justify-content:space-between"><span class="small"><b>Events per night.</b> Click a bar to pick a night. Darker = headline shows.</span><span class="small" id="nightsNote"></span></div>
+    <svg id="nightsChart" role="img" aria-label="Events per night"></svg>
+  </div>
+
+  <div class="grid">
+    <div>
+      <div id="map" role="region" aria-label="Map of events"></div>
+      <div class="legend" id="legend"></div>
+      <p class="note" id="mapNote"></p>
+    </div>
+    <div class="list">
+      <div class="list-head"><span class="small"><b id="count">0</b><span id="countLbl"> events match</span></span><button class="btn" id="dlFiltered">Save these to my calendar (.ics)</button></div>
+      <div class="items" id="items"></div>
+    </div>
+  </div>
+  <p class="note">Prices are the lowest listed price on the day of recording, in naira, before fees. Prices move: check with the organiser before you pay or travel. Times are as listed.</p>
+</section>
+
+<section class="panel" id="cal">
+  <p class="lede">Subscribe once and the events appear in Google Calendar, Apple Calendar or Outlook. When the list is recounted, subscribed calendars update by themselves.</p>
+  <div class="subs" id="subs"></div>
+  <p class="note"><b>Google Calendar:</b> Other calendars, then From URL, then paste the link. <b>Apple Calendar:</b> File, then New Calendar Subscription. <b>Outlook:</b> Add calendar, then Subscribe from web. To save a one-off copy instead, use the Download button, or the Planner's "Save these" button for your own filtered list.</p>
+</section>
+
+<section class="panel" id="notes">
+  <p class="lede" style="margin-bottom:16px">Five readings of the same dataset, written from an analyst's chair. Each number sits in <code>insights_counts.csv</code> in the repository with how it was derived. Interpretation is labelled as such.</p>
+  <div id="findings"></div>
+</section>
+
+<section class="panel method" id="method">
+  <h2>What's counted</h2>
+  <p>A public event dated 15 December 2026 to 2 January 2027 at a venue placed in Lagos. A multi-day run of the same show counts once. A festival night with its own line-up and its own ticket counts as its own event. Free events are included.</p>
+  <p>Left out: conferences, lectures and business launches, church services, sports tournaments, vendor forms, adult listings, private parties, cancelled or duplicate listings, and listings that couldn't be placed in Lagos.</p>
+  <h2>Sources</h2>
+  <ul>
+    <li>Lagos State December calendar, as published by Punch, 28 November 2026</li>
+    <li>lists.ng, "Detty December 2026: every concert, date and venue", 5 December 2026</li>
+    <li>DOT Tix event pages, recorded 8 and 9 December 2026</li>
+    <li>Tix Africa listings for Nigeria in the window, recorded 8 December 2026, read one page at a time; map pins read from each event page on 8 and 9 December 2026</li>
+    <li>Venue coordinates not on a listing: OpenStreetMap (Nominatim), 9 December 2026</li>
+  </ul>
+  <h2>How to read the map</h2>
+  <p>Solid dots sit on the venue. Hollow dots are approximate: the listing gave only an area (such as "Ikeja" or "Lekki Phase 1") or a street. Events with no usable location stay in the list but not on the map.</p>
+  <h2>Limits</h2>
+  <ul>
+    <li>Eventbrite, Nairabox and promoters' own sites are not covered yet, so the count is a floor.</li>
+    <li>Late-December listings go up later. Christmas week and New Year's Eve counts will rise at the recount.</li>
+    <li>Event type and area are my own classification from each listing's name, venue and map pin.</li>
+    <li>"From" prices are the lowest price shown on the listing, not every tier, and exclude fees.</li>
+  </ul>
+  <h2>Data and corrections</h2>
+  <p>All data, scripts' outputs and the source of this page: <a href="https://github.com/zaheirrrrr/detty-december-index">github.com/zaheirrrrr/detty-december-index</a>. Spot a missing event or a wrong row? <a href="https://github.com/zaheirrrrr/detty-december-index/issues">Open an issue</a> with the public listing link.</p>
+</section>
+</div>
+<footer><div class="wrap">The Detty December Index is case study one of a 100-day public build on AI and data for events, music and media, by Emmanuel Bisi-Ayeni. Public data only. No ads, no tracking. Map data © OpenStreetMap contributors.</div></footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="data.js"></script>
+<script>
+(function(){
+const E=DATA.events, I=DATA.insights, C=DATA.counts;
+const NIGHTS=[];{const d=new Date(Date.UTC(2026,11,15));for(let i=0;i<19;i++){NIGHTS.push(d.toISOString().slice(0,10));d.setUTCDate(d.getUTCDate()+1);}}
+const BUDGETS=[0,2000,3000,4000,5000,6000,7500,8000,9000,10000,11000,12500,15000,17500,20000,22500,25000,27500,30000,35000,40000,45000,50000,60000,70000,80000,100000,125000,150000,200000,300000,Infinity];
+const TYPE_COL={party:'#c2410c',concert:'#2b5b84',festival:'#a8741a','workshop/class':'#2f6f4f','market/pop-up':'#7a3b69','theatre/comedy/film':'#2a7d7b','food/dining':'#9a5b2e',culture:'#5b6b2f',wellness:'#4f6a8a'};
+const AREA_LABEL={Island:'Island',Mainland:'Mainland','Badagry/Epe/beaches':'Beaches, Badagry, Epe',Unknown:'Area unknown'};
+const fmtN=n=>'₦'+n.toLocaleString('en-GB');
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dayName=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+const priceText=e=>e.free?'Free':(e.p!=null?'From '+fmtN(e.p):(e.so?'Sold out':'Price not published'));
+document.getElementById('asof').textContent=DATA.asof;
+
+// stats
+const series=new Set(E.map(e=>e.s));
+const perNight={},headNight={};
+NIGHTS.forEach(n=>{perNight[n]=new Set();headNight[n]=new Set();});
+E.forEach(e=>{if(perNight[e.d]){perNight[e.d].add(e.s);if(e.src!=='Tix Africa')headNight[e.d].add(e.s);}});
+document.getElementById('stats').innerHTML=[
+  [C.C01,'events in 19 nights'],[C['N2026-12-19'],'on Saturday 19 December, the busiest night'],[C.C03,'in the weekend of 18 to 20 December'],[fmtN(+I['I4-Island-median'])+' vs '+fmtN(+I['I4-Mainland-median']),'median lowest price, Island vs Mainland']
+].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+// tabs
+document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  document.querySelectorAll('section.panel').forEach(p=>p.classList.toggle('on',p.id===b.dataset.tab));
+  if(b.dataset.tab==='plan')setTimeout(()=>map.invalidateSize(),50);
+  history.replaceState(null,'','#'+b.dataset.tab);
+});
+if(location.hash){const t=document.querySelector(`nav.tabs button[data-tab="${location.hash.slice(1)}"]`);if(t)t.click();}
+
+// types
+const types=[...new Set(E.map(e=>e.ty))].sort();
+document.getElementById('type').innerHTML+=types.map(t=>`<option>${esc(t)}</option>`).join('');
+document.getElementById('legend').innerHTML=types.map(t=>`<span><i style="background:${TYPE_COL[t]||'#777'}"></i>${esc(t)}</span>`).join('')+'<span><i style="border:2px solid #555;background:#fff"></i>approximate location</span>';
+
+// map
+const map=L.map('map',{scrollWheelZoom:false}).setView([6.47,3.42],11);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:19}).addTo(map);
+const layer=L.layerGroup().addTo(map);
+
+// state
+const st={night:4,all:false,budget:31,unknown:true,area:'',type:''};
+const $=id=>document.getElementById(id);
+function filtered(){
+  const max=BUDGETS[st.budget];
+  return E.filter(e=>(st.all||e.d===NIGHTS[st.night])
+    &&(!st.area||e.a===st.area)&&(!st.type||e.ty===st.type)
+    &&(e.p!=null?e.p<=max:(st.unknown&&max===Infinity)||(st.unknown&&e.p==null)));
+}
+function dedupe(rows){ // one card per series per night
+  const seen=new Set();return rows.filter(e=>{const k=e.s+'|'+e.d;if(seen.has(k))return false;seen.add(k);return true;});
+}
+function render(){
+  $('nightLabel').textContent=st.all?'All nights':dayName(NIGHTS[st.night]);
+  $('allNights').setAttribute('aria-pressed',st.all);
+  $('budgetLabel').textContent=BUDGETS[st.budget]===Infinity?'Any budget':(BUDGETS[st.budget]===0?'Free only':'Up to '+fmtN(BUDGETS[st.budget]));
+  const rows=dedupe(filtered()).sort((a,b)=>a.d.localeCompare(b.d)||(a.t||'99').localeCompare(b.t||'99')||a.n.localeCompare(b.n));
+  $('count').textContent=rows.length;$('countLbl').textContent=st.all?` dates match (${new Set(rows.map(e=>e.s)).size} events; a multi-day show appears on each date)`:' events match';
+  $('items').innerHTML=rows.length?rows.map(e=>`<div class="ev">
+    <h3><span class="tag" style="background:${TYPE_COL[e.ty]||'#777'}">${esc(e.ty)}</span>${esc(e.n)}</h3>
+    <div class="meta">${st.all?esc(dayName(e.d))+' · ':''}${e.t?esc(e.t)+(e.te?'–'+esc(e.te):'')+' · ':''}${esc(e.v)} · ${esc(AREA_LABEL[e.a]||e.a)}</div>
+    <div class="meta"><span class="price">${esc(priceText(e))}</span>${e.acts?' · '+esc(e.acts.replace(/;/g,',')):''}</div>
+    <div class="links"><a href="${esc(e.u)}" target="_blank" rel="noopener">${e.src==='Tix Africa'||e.src==='DOT Tix'?'Listing':'Source'}</a><button data-ics="${esc(e.id)}">Add to calendar</button></div>
+  </div>`).join(''):'<div class="empty">Nothing matches. Try another night, a higher budget or all areas.</div>';
+  // map
+  layer.clearLayers();
+  const groups={};let unmapped=0;
+  rows.forEach(e=>{if(e.lat==null){unmapped++;return;}const k=e.lat.toFixed(4)+','+e.lng.toFixed(4);(groups[k]=groups[k]||[]).push(e);});
+  Object.values(groups).forEach(g=>{
+    const e0=g[0],approx=g.every(e=>e.pr!=='venue');
+    const col=TYPE_COL[e0.ty]||'#777';
+    L.circleMarker([e0.lat,e0.lng],{radius:Math.min(6+3*Math.sqrt(g.length-1)*2,18),color:approx?'#444':'#fff',weight:approx?2:1.5,fillColor:approx?'#fff':col,fillOpacity:approx?0.85:0.9})
+     .bindPopup(`<h4>${esc(e0.v)}</h4>${approx?'<div class="small">Approximate location</div>':''}`+g.map(e=>`<div class="pop-ev"><b>${esc(e.n)}</b><br>${st.all?esc(dayName(e.d))+' · ':''}${e.t?esc(e.t)+' · ':''}${esc(priceText(e))}<br><a href="${esc(e.u)}" target="_blank" rel="noopener">${e.src==='Tix Africa'||e.src==='DOT Tix'?'Listing':'Source'}</a></div>`).join(''))
+     .addTo(layer);
+  });
+  $('mapNote').textContent=unmapped?`${unmapped} of these ${rows.length} events have no usable location and appear in the list only.`:'';
+  drawNights();
+}
+$('night').oninput=e=>{st.night=+e.target.value;st.all=false;render();};
+$('allNights').onclick=()=>{st.all=!st.all;render();};
+$('budget').oninput=e=>{st.budget=+e.target.value;render();};
+$('unknown').onchange=e=>{st.unknown=e.target.checked;render();};
+$('area').onchange=e=>{st.area=e.target.value;render();};
+$('type').onchange=e=>{st.type=e.target.value;render();};
+
+// nights chart
+function drawNights(){
+  const svg=$('nightsChart'),W=svg.clientWidth||900,H=120,pad=22,bw=(W-10)/19;
+  const max=Math.max(...NIGHTS.map(n=>perNight[n].size));
+  let s='';
+  NIGHTS.forEach((n,i)=>{
+    const tot=perNight[n].size,hd=headNight[n].size,h=(H-pad-14)*tot/max,hh=(H-pad-14)*hd/max,x=5+i*bw,sel=!st.all&&i===st.night;
+    s+=`<g class="bar" data-i="${i}"><title>${dayName(n)}: ${tot} events (${hd} headline)</title>
+      <rect x="${x+2}" y="${H-pad-h}" width="${bw-4}" height="${h}" fill="${sel?'#c2410c':'#e9b48f'}" rx="2"/>
+      <rect x="${x+2}" y="${H-pad-hh}" width="${bw-4}" height="${hh}" fill="${sel?'#7c2a08':'#b9733f'}" rx="2"/>
+      <text x="${x+bw/2}" y="${H-pad-h-3}" text-anchor="middle" font-size="10.5" fill="#5a554b">${tot}</text>
+      <text x="${x+bw/2}" y="${H-6}" text-anchor="middle" font-size="10" fill="${sel?'#1d1b16':'#8a8478'}" font-weight="${sel?700:400}">${new Date(n+'T12:00:00Z').getUTCDate()}</text>
+      <rect x="${x}" y="0" width="${bw}" height="${H}" fill="transparent"/></g>`;
+  });
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=s;
+  svg.querySelectorAll('.bar').forEach(g=>g.onclick=()=>{st.night=+g.dataset.i;st.all=false;$('night').value=st.night;render();});
+  $('nightsNote').textContent='Dec 15 to Jan 2';
+}
+window.addEventListener('resize',drawNights);
+
+// ICS
+function icsEsc(s){return String(s).replace(/\\/g,'\\\\').replace(/,/g,'\\,').replace(/;/g,'\\;').replace(/\n/g,'\\n');}
+function pad2(n){return String(n).padStart(2,'0');}
+function utcStamp(d,t,addH){const [y,m,dd]=d.split('-').map(Number);const [h,mi]=t.split(':').map(Number);const x=new Date(Date.UTC(y,m-1,dd,h-1,mi));if(addH)x.setUTCHours(x.getUTCHours()+addH);return x;}
+function fmtZ(x){return x.getUTCFullYear()+pad2(x.getUTCMonth()+1)+pad2(x.getUTCDate())+'T'+pad2(x.getUTCHours())+pad2(x.getUTCMinutes())+'00Z';}
+function vevent(e){
+  const L=['BEGIN:VEVENT','UID:'+e.id+'-'+e.d+'@detty-december-index','DTSTAMP:20261209T000000Z'];
+  if(e.t){const s=utcStamp(e.d,e.t);let en=e.te?utcStamp(e.d,e.te):utcStamp(e.d,e.t,4);if(en<=s)en.setUTCDate(en.getUTCDate()+1);L.push('DTSTART:'+fmtZ(s),'DTEND:'+fmtZ(en));}
+  else{const d=e.d.replace(/-/g,'');const nx=new Date(e.d+'T00:00:00Z');nx.setUTCDate(nx.getUTCDate()+1);L.push('DTSTART;VALUE=DATE:'+d,'DTEND;VALUE=DATE:'+nx.toISOString().slice(0,10).replace(/-/g,''));}
+  L.push('SUMMARY:'+icsEsc(e.n),'LOCATION:'+icsEsc(e.v+', Lagos'),'DESCRIPTION:'+icsEsc(priceText(e)+' (as listed on '+DATA.asof+'). Source: '+e.src+'. Check with the organiser before you travel. From the Detty December Index.'),'URL:'+e.u,'END:VEVENT');
+  return L;
+}
+function download(rows,name){
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Detty December Index//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:'+name];
+  rows.forEach(e=>L.push(...vevent(e)));L.push('END:VCALENDAR');
+  const blob=new Blob([L.join('\r\n')+'\r\n'],{type:'text/calendar'});const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download=name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);
+}
+$('dlFiltered').onclick=()=>{const r=dedupe(filtered());if(r.length)download(r,'Detty December Lagos - my picks');};
+$('items').addEventListener('click',ev=>{const id=ev.target.dataset&&ev.target.dataset.ics;if(id){const e=E.find(x=>x.id===id);download([e],e.n);}});
+
+// subscriptions
+const base=location.href.replace(/[#?].*$/,'').replace(/index\.html$/,'').replace(/\/?$/,'/');
+const SUBS=[['all','All events',E.length],['headline','Headline shows only',E.filter(e=>e.src!=='Tix Africa').length],['island','Island',E.filter(e=>e.a==='Island').length],['mainland','Mainland',E.filter(e=>e.a==='Mainland').length],['beaches','Beaches, Badagry, Epe',E.filter(e=>e.a==='Badagry/Epe/beaches').length]];
+$('subs').innerHTML=SUBS.map(([k,n,c])=>{const url=base+'calendars/'+k+'.ics';return `<div class="sub"><h3>${esc(n)}</h3><div class="small">${c} calendar entries</div>
+  <div class="row"><a class="btn" href="${esc(url.replace(/^https?:/,'webcal:'))}">Subscribe</a><a class="btn ghost" href="calendars/${k}.ics" download>Download</a><button class="btn ghost" data-copy="${esc(url)}">Copy link</button></div></div>`;}).join('');
+$('subs').addEventListener('click',e=>{const u=e.target.dataset&&e.target.dataset.copy;if(u){navigator.clipboard.writeText(u).then(()=>{e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy link',1500);});}});
+
+// ---------- analyst notes ----------
+const n=k=>+I[k];
+function hbar(rows,max,fmt){ // rows: [label,value,sub]
+  const H=rows.length*34+6;let s=`<svg viewBox="0 0 440 ${H}" role="img">`;
+  rows.forEach(([l,v,sub,col],i)=>{const y=6+i*34,w=Math.max(2,300*v/max);s+=`<text x="0" y="${y+15}" font-size="12.5" fill="#1d1b16">${esc(l)}</text><rect x="120" y="${y+3}" width="${w}" height="18" rx="3" fill="${col||'#c2410c'}"/><text x="${126+w}" y="${y+16}" font-size="12.5" font-weight="700" fill="#1d1b16">${esc(fmt(v))}</text>${sub?`<text x="120" y="${y+32}" font-size="10.5" fill="#8a8478">${esc(sub)}</text>`:''}`;});
+  return s+'</svg>';
+}
+function iqr(rows){ // [label, q1, med, q3, n]
+  const max=40000,X=v=>130+290*Math.min(v,max)/max,H=rows.length*40+30;let s=`<svg viewBox="0 0 440 ${H}" role="img">`;
+  [0,10000,20000,30000,40000].forEach(v=>{s+=`<line x1="${X(v)}" x2="${X(v)}" y1="0" y2="${H-18}" stroke="#eee"/><text x="${X(v)}" y="${H-4}" font-size="10" text-anchor="middle" fill="#8a8478">${v?'₦'+v/1000+'k':'₦0'}</text>`;});
+  rows.forEach(([l,q1,m,q3,c],i)=>{const y=10+i*40;s+=`<text x="0" y="${y+14}" font-size="12.5">${esc(l)}</text><text x="0" y="${y+28}" font-size="10.5" fill="#8a8478">${c} paid events</text><rect x="${X(q1)}" y="${y+4}" width="${X(q3)-X(q1)}" height="18" rx="3" fill="#fde7d9" stroke="#e9b48f"/><line x1="${X(m)}" x2="${X(m)}" y1="${y+1}" y2="${y+25}" stroke="#c2410c" stroke-width="3"/><text x="${X(m)}" y="${y+37}" font-size="11" font-weight="700" text-anchor="middle">${fmtN(m)}</text>`;});
+  return s+'</svg>';
+}
+function hours(){
+  const v=[...Array(24)].map((_,h)=>n('I5-h'+pad2(h))),order=[...Array(24)].map((_,i)=>(i+6)%24),max=Math.max(...v);
+  let s='<svg viewBox="0 0 440 150" role="img">';
+  order.forEach((h,i)=>{const x=8+i*17.6,hh=110*v[h]/max,col=(h>=5&&h<17)?'#2f6f4f':(h>=17&&h<21?'#a8741a':'#2b5b84');s+=`<rect x="${x}" y="${120-hh}" width="14" height="${hh}" rx="2" fill="${col}"><title>${pad2(h)}:00 – ${v[h]} events</title></rect>`;if(h%3===0)s+=`<text x="${x+7}" y="134" font-size="10" text-anchor="middle" fill="#8a8478">${pad2(h)}</text>`;});
+  s+=`<text x="8" y="148" font-size="10.5" fill="#2f6f4f">■ daytime 05–17</text><text x="130" y="148" font-size="10.5" fill="#a8741a">■ evening 17–21</text><text x="252" y="148" font-size="10.5" fill="#2b5b84">■ late 21–05</text>`;
+  return s+'</svg>';
+}
+function nightsStack(){
+  const max=Math.max(...NIGHTS.map(x=>perNight[x].size));let s='<svg viewBox="0 0 440 160" role="img">';
+  NIGHTS.forEach((d,i)=>{const t=perNight[d].size,h=headNight[d].size,x=6+i*22.8,ht=120*t/max,hh=120*h/max,q=t<=5;
+    s+=`<rect x="${x}" y="${130-ht}" width="18" height="${ht}" rx="2" fill="${q?'#9fc4b0':'#e9b48f'}"/><rect x="${x}" y="${130-hh}" width="18" height="${hh}" rx="2" fill="${q?'#2f6f4f':'#b9733f'}"><title>${dayName(d)}: ${t} events, ${h} headline</title></rect><text x="${x+9}" y="${126-ht}" font-size="9.5" text-anchor="middle" fill="#5a554b">${t}</text><text x="${x+9}" y="143" font-size="9.5" text-anchor="middle" fill="#8a8478">${new Date(d+'T12:00:00Z').getUTCDate()}</text>`;});
+  s+='<text x="6" y="158" font-size="10.5" fill="#2f6f4f">■ quiet nights (5 or fewer)</text><text x="200" y="158" font-size="10.5" fill="#b9733f">darker = headline shows</text>';
+  return s+'</svg>';
+}
+function stack(){
+  const parts=[['Lagos',n('I7-Lagos'),'#c2410c'],['Elsewhere in Nigeria',n('I7-Other Nigerian cities')+n('I7-Abuja')+n('I7-Ibadan')+n('I7-Port Harcourt')+n('I7-Enugu'),'#2b5b84'],['Not confirmed',n('I7-Location not confirmed'),'#c9c3b6'],['Online',n('I7-Online'),'#8a8478']];
+  const tot=n('I7-total');let x=0,s='<svg viewBox="0 0 440 110" role="img">';
+  parts.forEach(([l,v,c],i)=>{const w=430*v/tot;s+=`<rect x="${5+x}" y="10" width="${w}" height="34" fill="${c}"><title>${l}: ${v}</title></rect>`;if(w>40)s+=`<text x="${5+x+6}" y="32" font-size="12" font-weight="700" fill="#fff">${v}</text>`;s+=`<rect x="${5+(i%2)*215}" y="${58+Math.floor(i/2)*22}" width="10" height="10" fill="${c}"/><text x="${20+(i%2)*215}" y="${67+Math.floor(i/2)*22}" font-size="12">${esc(l)}: ${v}</text>`;x+=w;});
+  return s+'</svg>';
+}
+const jumps=Object.keys(I).filter(k=>k.startsWith('I8-jump-')).map(k=>[k,I[k]]);
+const F=[
+ {t:`The Island prices almost four times higher than the Mainland`,
+  pts:[`Median lowest paid price on the Island: <b>${fmtN(n('I4-Island-median'))}</b> across ${n('I4-Island-paid-n')} events. Mainland: <b>${fmtN(n('I4-Mainland-median'))}</b> across ${n('I4-Mainland-paid-n')}. That's a ratio of <b>${I['I4-ratio']}</b>.`,
+       `The gap holds when you compare like with like. Parties alone: ${fmtN(n('I4-party-Island'))} on the Island against ${fmtN(n('I4-party-Mainland'))} on the Mainland.`,
+       `${n('I4-Island-o30k')} of the Island's ${n('I4-Island-paid-n')} paid events start at ₦30,000 or more. The Mainland has ${n('I4-Mainland-o30k')}.`,
+       `The Mainland carries more free events: ${n('I4-Mainland-free')} of ${n('I4-Mainland-priced')} priced listings, against ${n('I4-Island-free')} of ${n('I4-Island-priced')} on the Island.`,
+       `Beaches, Badagry and Epe sit with the Island: median ${fmtN(n('I4-Badagry-median'))} across ${n('I4-Badagry-paid-n')} events.`],
+  read:`Lagos runs two December markets on one calendar. The Island and the beaches price for visitors and the diaspora; the Mainland prices for residents. Any "average Detty December ticket" figure hides that split, so the index reports the two separately from here on.`,
+  cav:`Tix Africa listings only, one per event, lowest listed price on 8 December 2026, before fees. Areas from each listing's map pin or venue name. Headline concerts are excluded here because most sit on the Island and would widen the gap further.`,
+  chart:()=>iqr([['Island',n('I4-Island-q1'),n('I4-Island-median'),n('I4-Island-q3'),n('I4-Island-paid-n')],['Mainland',n('I4-Mainland-q1'),n('I4-Mainland-median'),n('I4-Mainland-q3'),n('I4-Mainland-paid-n')],['Beaches/Badagry',n('I4-Badagry-q1'),n('I4-Badagry-median'),n('I4-Badagry-q3'),n('I4-Badagry-paid-n')]])+'<div class="small">Bar = middle half of prices (25th to 75th percentile). Line = median.</div>',
+  src:'insights_counts.csv: I4-*'},
+ {t:`Daytime Detty is the premium product`,
+  pts:[`<b>${n('I5-day')}</b> of ${n('I5-n')} Tix Africa events start before 5pm (${I['I5-day-share']}). Only ${n('I5-late')} (${I['I5-late-share']}) start at 9pm or later.`,
+       `Daytime events cost more: median lowest price <b>${fmtN(n('I5-day-median'))}</b>, against <b>${fmtN(n('I5-late-median'))}</b> for late starts.`,
+       `The daytime mix: ${n('I5-day-type-party')} parties (pool, beach and day raves), ${n('I5-day-type-workshop/class')} classes and workshops, ${n('I5-day-type-market/pop-up')} markets and pop-ups.`,
+       `Saturday carries ${n('I5-day-Sat')} of the ${n('I5-day')} daytime events.`],
+  read:`Daytime formats sell an experience with a fixed headcount: paint-and-sip, brunch, a pool party with a capped list. Late events sell volume at the door. The daytime slot is where the price per head is highest and the competition from headline concerts is lowest, since almost every headline show starts in the evening.`,
+  cav:`Start time as listed on Tix Africa. Headline shows are excluded because most press listings give no start time.`,
+  chart:()=>hours(),src:'insights_counts.csv: I5-*'},
+ {t:`The quiet nights are weekdays, and the long tail avoids headline nights`,
+  pts:[`The median night has <b>${I['I6-median']}</b> events. Six nights have 5 or fewer: Monday 21, Tuesday 22 and Tuesday 29 December, then 31 December, 1 and 2 January.`,
+       `On Monday 21 December, ${headNight['2026-12-21'].size} of the ${perNight['2026-12-21'].size} events are headline shows: Rhythm Unplugged, Lauryn Hill, Oxlade and Elite Fest. Smaller promoters left that night alone.`,
+       `Saturday 19 December is the opposite: ${perNight['2026-12-19'].size} events, of which ${perNight['2026-12-19'].size-headNight['2026-12-19'].size} are small and mid-sized events.`,
+       `The long tail clusters on two weekends: 18 to 20 December and 26 to 27 December.`],
+  read:`Small promoters schedule around the weekend, not around the headliners. That puts 40-plus small events against each other on 19 December, while a weekday like 22 December has two headline shows and three other events. For an attendee, the weekdays are the uncrowded nights. New Year's Eve looks quiet only because late listings haven't gone up yet.`,
+  cav:`Snapshot of listings on 8 December 2026. Christmas week and New Year counts will rise at the recount. This is a reading of the calendar, not advice to any promoter.`,
+  chart:()=>nightsStack(),src:'insights_counts.csv: I6-*'},
+ {t:`Lagos holds ${I['I7-lagos-share']} of Nigeria's December listings on one platform`,
+  pts:[`Of <b>${n('I7-total')}</b> Tix Africa listings in Nigeria for the window, <b>${n('I7-Lagos')}</b> are in Lagos.`,
+       `${n('I7-Other Nigerian cities')+n('I7-Abuja')+n('I7-Ibadan')+n('I7-Port Harcourt')+n('I7-Enugu')} are elsewhere in Nigeria, including at least ${n('I7-Abuja')} in Abuja, ${n('I7-Ibadan')} in Ibadan and ${n('I7-Port Harcourt')} in Port Harcourt.`,
+       `${n('I7-Location not confirmed')} listings give no location that could be placed, and ${n('I7-Online')} are online.`],
+  read:`Detty December is a Lagos brand, and the ticketing data says the same thing. Abuja and Port Harcourt run their own seasons on a fraction of the volume, which makes them the obvious next comparison for the Africa thread of this project.`,
+  cav:`One platform (Tix Africa), all listings before scope rules. City counts for Abuja, Ibadan and Port Harcourt are minimums: a listing counts for a city only when its map pin or venue name places it there.`,
+  chart:()=>stack(),src:'insights_counts.csv: I7-*'},
+ {t:`The cheapest Detty December Fest tickets are already gone`,
+  pts:[`DOT Tix lists ${n('I8-tiers')} ticket tiers across ${n('I8-events')} Detty December Fest nights. ${n('I8-soldout')} are sold out, and every one of them is an early-bird tier.`,
+       `The step from a sold-out early bird to the next ticket is 67% to 150%.`,
+       `${n('I8-tix-soldout')} Tix Africa events already show Sold Out.`,
+       `No price or status changed between the 8 and 9 December snapshots. The tracker records every tier at each check until 2 January.`],
+  read:`Early-bird tiers do their job: they sell first and set a reference price that makes General Access look like the default. The question for the rest of December is whether General Access moves too, or whether promoters hold it and let tables and VIP absorb late demand. The tracker answers that week by week.`,
+  cav:`DOT Tix only for tier-level tracking; Tix Africa shows only the lowest price per listing. Snapshot dates: 8 and 9 December 2026.`,
+  chart:()=>'<table class="mini"><tr><th>Event</th><th>Price step</th></tr>'+jumps.map(([k,v])=>`<tr><td>${esc(E.find(e=>e.id===k.slice(8))?.n||k)}</td><td class="n">${esc(v.replace(/N(\d)/g,'₦$1'))}</td></tr>`).join('')+'</table><div class="small" style="margin-top:6px">Sold-out early-bird tier to General Access, DOT Tix, 9 December 2026.</div>',
+  src:'insights_counts.csv: I8-*, price_snapshots.csv'}
+];
+$('findings').innerHTML=F.map((f,i)=>`<article class="finding"><div class="num">Finding ${i+1} of ${F.length}</div><h2>${f.t}</h2>
+  <div class="cols"><div><ul>${f.pts.map(p=>`<li>${p}</li>`).join('')}</ul><div class="read"><b>My read:</b> ${esc(f.read)}</div><div class="caveat">${esc(f.cav)}</div><div class="src">${esc(f.src)}</div></div><div class="chart">${f.chart()}</div></div></article>`).join('');
+
+render();
+})();
+</script>
+</body>
+</html>
