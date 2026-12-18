@@ -1,0 +1,4 @@
+jt_id,event_name,event_date,doors_time,venue,area,event_type,in_scope,listing_url,notes,date_recorded,recorded_by
+J001,Jareyy Live in Concert 3.0,2026-12-19,19:00,Lagos (venue not shown on card),Unknown,concert,yes,https://www.jetronticket.com/jareyy-live-concert,,2026-12-12,Claude
+J002,Red Room,2026-12-27,09:00,Lagos (venue not shown on card),Unknown,party,yes,https://www.jetronticket.com/redrooom,themed and house parties category,2026-12-12,Claude
+J003,Abesan Soundwave II,2026-12-19,20:00,Lagos (venue not shown on card),Mainland,concert,yes,https://www.jetronticket.com/abesansoundwave02,"area from event name (Abesan, Alimosho)",2026-12-12,Claude

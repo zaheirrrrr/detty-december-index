@@ -1,0 +1,17 @@
+bk_id,event_name,event_date,doors_time,venue,area,event_type,in_scope,price_ngn,listing_url,notes,date_recorded,recorded_by
+K001,CLUB IJGB (RAVE AFTER HOUR) @ LOUD LAGOS,2026-12-15,04:00,"Loud Lagos, 131B Ahmadu Bello Way, Victoria Island",Island,party,yes,0,https://getbookt.io/events/club-ijgb-rave-after-hour-loud-lagos-2906,"daily listing, 19 dates in window (ids 2906-2924); counted once",2026-12-12,Claude
+K002,Mutual Friends; Second Mix,2026-12-18,21:00,"Plot 33, Block 15 Admiralty Way, Lekki Phase 1",Island,party,yes,5550,https://getbookt.io/events/mutual-friends-second-mix,,2026-12-12,Claude
+K003,Unlimited Cocktails,2026-12-18,06:00,"31A Admiralty Way, Lekki Phase 1",Island,,"no: restaurant promotion, not an event",0,https://getbookt.io/events/unlimited-cocktails-2695,also 25 Dec (unlimited-cocktails-2696),2026-12-12,Claude
+K004,December Funfair,2026-12-20,00:00,"251/253 Ikorodu Rd, Ilupeju",Mainland,other,yes,4500,https://getbookt.io/events/december-funfair,runs 20 Dec 2026 to 3 Jan 2027,2026-12-12,Claude
+K005,SILENT DISCO RUN PARTY MAINLAND,2026-12-20,19:00,"223 Ago Palace Way, Oshodi-Isolo",Mainland,party,yes,9166.67,https://getbookt.io/events/silent-disco-party-mainland,"from-price shown as N9,166.67",2026-12-12,Claude
+K006,DANCE AND GO HOME X WESTWAY: ONE NIGHT IN LAGOS,2026-12-20,21:00,"1637 Adetokunbo Ademola St, Victoria Island",Island,party,yes,20000,https://getbookt.io/events/dance-and-go-home-x-westway-one-night-in-lagos,,2026-12-12,Claude
+K007,JAMA! Brunch Lagos,2026-12-22,15:00,"12 Sir Samuel Manuwa St, Victoria Island",Island,food/dining,yes,0,https://getbookt.io/events/jama-brunch-lagos,,2026-12-12,Claude
+K008,AFRO-FIT LAGOS,2026-12-23,15:00,"14 Ojomu Rd, Ikoyi",Island,other,yes,15000,https://getbookt.io/events/afrofit-lagos-2853,fitness,2026-12-12,Claude
+K009,Bpm ctrl Avant Garde,2026-12-24,21:00,Lagos (venue not shown),Unknown,party,yes,10000,https://getbookt.io/events/bpm-ctrl-avant-garde,listed under Book't Lagos; no address,2026-12-12,Claude
+K010,AFRO-RUN LAGOS,2026-12-26,06:30,"7/12 Rumens Rd, Ikoyi",Island,other,yes,0,https://getbookt.io/events/afrorun-lagos,run club,2026-12-12,Claude
+K011,Vibes Assembly,2026-12-26,21:00,Lagos (venue not shown),Unknown,party,yes,10500,https://getbookt.io/events/vibes-assembly-2832,listed under Book't Lagos; no address,2026-12-12,Claude
+K012,SWEATITOUT XXXXX,2026-12-26,22:30,"Block 8, Plot 2, Okunde Blue Water Scheme, Elegushi Beach, Lekki",Island,party,yes,10950,https://getbookt.io/events/sweatitout-xxxxx,,2026-12-12,Claude
+K013,Girls Trip: Brunch & Besties Lagos,2026-12-27,16:00,Lagos (venue not shown),Unknown,food/dining,yes,110000,https://getbookt.io/events/girls-trip-brunch-besties-lagos,map link says Lagos only,2026-12-12,Claude
+K014,The Glam Social Lagos,2026-12-27,12:00,"Ozumba Mbadiwe Ave, Victoria Island",Island,party,no: duplicate listing (on Tix Africa as T247),99000,https://getbookt.io/events/the-glam-social-lagos,,2026-12-12,Claude
+K015,Mini Rave: Holiday Edition,2026-12-30,13:00,"Plot 2 & 3, Water Corporation Dr, Victoria Island Annex",Island,party,yes,20000,https://getbookt.io/events/mini-rave-holiday-edition,,2026-12-12,Claude
+K016,Dark & Mask Rave,2026-12-31,21:00,Lagos (venue not shown),Unknown,party,yes,5000,https://getbookt.io/events/dark-mask-rave,listed under Book't Lagos; no address,2026-12-12,Claude

@@ -1,266 +1,608 @@
-tier_id,event_id,tier_name,price_ngn,admits,sold_out,price_phase,listing_url,date_recorded,recorded_by,notes
-TR001,H002,"from (listing, 2-day pass)",30000,1,N,current,https://tix.dot360.co/event/antag-fest-lagos,2026-12-08,Claude,
-TR002,H006,from (reported),80000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,"price as reported by lists.ng, not the ticket page"
-TR003,H009,General Access,50000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,
-TR004,H009,Golden Circle,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,
-TR005,H009,VIP Seating,300000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,
-TR006,H009,Black Table Seat,1500000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,16 left
-TR007,H009,Gold Table Seat,2200000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,16 left
-TR008,H009,Platinum Table Seat,3000000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,16 left
-TR009,H009,Diamond Table Seat,3700000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,16 left
-TR010,H011,from (reported),35000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,"price as reported by lists.ng, not the ticket page"
-TR011,H019,General Access,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark,2026-12-08,Claude,
-TR012,H019,Golden Circle,70000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark,2026-12-08,Claude,
-TR013,H019,VIP Standing,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark,2026-12-08,Claude,
-TR014,H020,"from (listing, 2-day pass)",30000,1,N,current,https://tix.dot360.co/event/float-and-flex,2026-12-08,Claude,
-TR015,H022,General Access,100000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,price as reported by lists.ng
-TR016,H026,from (listing),3340,1,N,current,https://tix.africa/discover/badagry-to-the-world-concert-2,2026-12-08,Claude,lowest price shown on Tix Africa discover listing
-TR017,H029,from (reported),5000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,"price as reported by lists.ng, not the ticket page"
-TR018,H030,from (listing),43300,1,N,current,https://tix.africa/discover/theunexpectedchristmas,2026-12-08,Claude,lowest price shown on Tix Africa discover listing
-TR019,H031,General Access,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-club-x,2026-12-08,Claude,
-TR020,H031,Golden Circle,70000,1,N,current,https://tix.dot360.co/event/detty-december-festival-club-x,2026-12-08,Claude,
-TR021,H031,VIP Seating,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-club-x,2026-12-08,Claude,
-TR022,H033,Early Bird Wave II,30000,1,Y,early bird,https://tix.dot360.co/event/lauryn-hill-ft-wyclef-jean-yg-marley-zion-marley,2026-12-08,Claude,shown as Sold out
-TR023,H033,General Access,50000,1,N,current,https://tix.dot360.co/event/lauryn-hill-ft-wyclef-jean-yg-marley-zion-marley,2026-12-08,Claude,
-TR024,H033,Golden Circle,150000,1,N,current,https://tix.dot360.co/event/lauryn-hill-ft-wyclef-jean-yg-marley-zion-marley,2026-12-08,Claude,
-TR025,H033,VIP Seating,300000,1,N,current,https://tix.dot360.co/event/lauryn-hill-ft-wyclef-jean-yg-marley-zion-marley,2026-12-08,Claude,
-TR026,H035,from (reported),50000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,"price as reported by lists.ng, not the ticket page"
-TR027,H041,from (listing),30000,1,N,current,https://tix.africa/discover/hwttickets,2026-12-08,Claude,lowest price shown on Tix Africa discover listing
-TR028,H042,General Access,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-village-nights-1-copy,2026-12-08,Claude,
-TR029,H042,Golden Circle,70000,1,N,current,https://tix.dot360.co/event/detty-december-festival-village-nights-1-copy,2026-12-08,Claude,
-TR030,H042,VIP Standing,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-village-nights-1-copy,2026-12-08,Claude,
-TR031,H044,Early Bird,10000,1,Y,early bird,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special,2026-12-08,Claude,shown as Sold out
-TR032,H044,General Access,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special,2026-12-08,Claude,
-TR033,H044,Golden Circle,75000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special,2026-12-08,Claude,
-TR034,H044,VIP,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special,2026-12-08,Claude,
-TR035,H045,General Access,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special-copy,2026-12-08,Claude,
-TR036,H045,Golden Circle,80000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special-copy,2026-12-08,Claude,
-TR037,H045,VIP Seating,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special-copy,2026-12-08,Claude,
-TR038,H052,Early Bird,30000,1,Y,early bird,https://tix.dot360.co/event/detty-december-fest-ft-summer-walker,2026-12-08,Claude,shown as Sold out
-TR039,H052,General Access,50000,1,N,current,https://tix.dot360.co/event/detty-december-fest-ft-summer-walker,2026-12-08,Claude,
-TR040,H052,Golden Circle,150000,1,N,current,https://tix.dot360.co/event/detty-december-fest-ft-summer-walker,2026-12-08,Claude,
-TR041,H052,VIP Seating,300000,1,N,current,https://tix.dot360.co/event/detty-december-fest-ft-summer-walker,2026-12-08,Claude,
-TR042,H053,Early Bird,30000,1,Y,early bird,https://tix.dot360.co/event/young-thug,2026-12-08,Claude,shown as Sold out
-TR043,H053,General Access,50000,1,N,current,https://tix.dot360.co/event/young-thug,2026-12-08,Claude,
-TR044,H053,Golden Circle,150000,1,N,current,https://tix.dot360.co/event/young-thug,2026-12-08,Claude,
-TR045,H053,VIP Seating,300000,1,N,current,https://tix.dot360.co/event/young-thug,2026-12-08,Claude,
-TR046,H056,General Access,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark-copy,2026-12-08,Claude,
-TR047,H056,Golden Circle,70000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark-copy,2026-12-08,Claude,
-TR048,H056,VIP Standing,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark-copy,2026-12-08,Claude,
-TR049,T001,from (listing),16300,1,N,current,https://tix.africa/discover/vybehous-the-ultimate-rooftop-party,2026-12-08,Claude,lowest price shown on discover listing
-TR050,T002,from (listing),4420,1,N,current,https://tix.africa/discover/pristinesoakersparty,2026-12-08,Claude,lowest price shown on discover listing
-TR051,T004,from (listing),0,1,N,current,https://tix.africa/discover/kikoshoplagos,2026-12-08,Claude,lowest price shown on discover listing
-TR052,T005,from (listing),10360,1,N,current,https://tix.africa/discover/the-side-a-experience-02,2026-12-08,Claude,lowest price shown on discover listing
-TR053,T011,from (listing),13060,1,N,current,https://tix.africa/discover/paintingthrillselnino,2026-12-08,Claude,lowest price shown on discover listing
-TR054,T012,from (listing),3340,1,N,current,https://tix.africa/discover/solace,2026-12-08,Claude,lowest price shown on discover listing
-TR055,T014,from (listing),0,1,N,current,https://tix.africa/discover/asonimiss27-ile-odun,2026-12-08,Claude,lowest price shown on discover listing
-TR056,T015,from (listing),81100,1,N,current,https://tix.africa/discover/all-white-boat-cruise-party,2026-12-08,Claude,lowest price shown on discover listing
-TR057,T019,from (listing),5500,1,N,current,https://tix.africa/discover/apapa-fest,2026-12-08,Claude,lowest price shown on discover listing
-TR058,T020,from (listing),0,1,N,current,https://tix.africa/discover/mobkilishi-holiday-jam-2026,2026-12-08,Claude,lowest price shown on discover listing
-TR059,T021,from (listing),0,1,N,current,https://tix.africa/discover/pwa,2026-12-08,Claude,lowest price shown on discover listing
-TR060,T022,from (listing),25000,1,N,current,https://tix.africa/discover/sip-paint-nautical-pool-edition,2026-12-08,Claude,lowest price shown on discover listing
-TR061,T023,from (listing),0,1,N,current,https://tix.africa/discover/vanilla-wild-pool-party,2026-12-08,Claude,lowest price shown on discover listing
-TR062,T024,from (listing),10000,1,N,current,https://tix.africa/discover/frequency-detty-december-edition,2026-12-08,Claude,lowest price shown on discover listing
-TR063,T026,from (listing),,1,Y,current,https://tix.africa/discover/lagos-waves-after-dark-party,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR064,T027,from (listing),0,1,N,current,https://tix.africa/discover/aparte-ccf,2026-12-08,Claude,lowest price shown on discover listing
-TR065,T029,from (listing),8740,1,N,current,https://tix.africa/discover/rare-ones-yard,2026-12-08,Claude,lowest price shown on discover listing
-TR066,T030,from (listing),50000,1,N,current,https://tix.africa/discover/kidcity-kidsmas-koncert,2026-12-08,Claude,lowest price shown on discover listing
-TR067,T031,from (listing),40060,1,N,current,https://tix.africa/discover/paint-and-play-beach-edition,2026-12-08,Claude,lowest price shown on discover listing
-TR068,T033,from (listing),140000,1,N,current,https://tix.africa/discover/somethingdifferentwithblox,2026-12-08,Claude,lowest price shown on discover listing
-TR069,T038,from (listing),40000,1,N,current,https://tix.africa/discover/foundersoffday,2026-12-08,Claude,lowest price shown on discover listing
-TR070,T039,from (listing),0,1,N,current,https://tix.africa/discover/aftermath,2026-12-08,Claude,lowest price shown on discover listing
-TR071,T040,from (listing),,1,Y,current,https://tix.africa/discover/ydkm,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR072,T042,from (listing),62200,1,N,current,https://tix.africa/discover/thekumucircle,2026-12-08,Claude,lowest price shown on discover listing
-TR073,T043,from (listing),22780,1,N,current,https://tix.africa/discover/maisonandmocha-matchamakingclass,2026-12-08,Claude,lowest price shown on discover listing
-TR074,T045,from (listing),,1,Y,current,https://tix.africa/discover/sweetees-social-club,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR075,T046,from (listing),35000,1,N,current,https://tix.africa/discover/reset-sweat-2-0,2026-12-08,Claude,lowest price shown on discover listing
-TR076,T047,from (listing),50000,1,N,current,https://tix.africa/discover/cpwmof,2026-12-08,Claude,lowest price shown on discover listing
-TR077,T051,from (listing),0,1,N,current,https://tix.africa/discover/postoffice-the-follow-up,2026-12-08,Claude,lowest price shown on discover listing
-TR078,T054,from (listing),10000,1,N,current,https://tix.africa/discover/thirstynalia-2026,2026-12-08,Claude,lowest price shown on discover listing
-TR079,T055,from (listing),21700,1,N,current,https://tix.africa/discover/manniefest,2026-12-08,Claude,lowest price shown on discover listing
-TR080,T056,from (listing),9100,1,N,current,https://tix.africa/discover/gbedu-and-grooves,2026-12-08,Claude,lowest price shown on discover listing
-TR081,T058,from (listing),33333,1,N,current,https://tix.africa/discover/blondiesplayroom,2026-12-08,Claude,lowest price shown on discover listing
-TR082,T060,from (listing),32500,1,N,current,https://tix.africa/discover/theritualofmaking,2026-12-08,Claude,lowest price shown on discover listing
-TR083,T061,from (listing),0,1,N,current,https://tix.africa/discover/the-playground-lock-off-edition-uage0d,2026-12-08,Claude,lowest price shown on discover listing
-TR084,T062,from (listing),15000,1,N,current,https://tix.africa/discover/ktgthebrand,2026-12-08,Claude,lowest price shown on discover listing
-TR085,T063,from (listing),32500,1,N,current,https://tix.africa/discover/ijgbatm8,2026-12-08,Claude,lowest price shown on discover listing
-TR086,T064,from (listing),32500,1,N,current,https://tix.africa/discover/ijgbatm7,2026-12-08,Claude,lowest price shown on discover listing
-TR087,T065,from (listing),32500,1,N,current,https://tix.africa/discover/ijgbatm6,2026-12-08,Claude,lowest price shown on discover listing
-TR088,T066,from (listing),32500,1,N,current,https://tix.africa/discover/ijgbatm5,2026-12-08,Claude,lowest price shown on discover listing
-TR089,T067,from (listing),32500,1,N,current,https://tix.africa/discover/ijgbatm4,2026-12-08,Claude,lowest price shown on discover listing
-TR090,T068,from (listing),32500,1,N,current,https://tix.africa/discover/ijgbatm3,2026-12-08,Claude,lowest price shown on discover listing
-TR091,T069,from (listing),32500,1,N,current,https://tix.africa/discover/ijgbatm2,2026-12-08,Claude,lowest price shown on discover listing
-TR092,T070,from (listing),32500,1,N,current,https://tix.africa/discover/ijgbatm1,2026-12-08,Claude,lowest price shown on discover listing
-TR093,T071,from (listing),30000,1,N,current,https://tix.africa/discover/kayyacht01,2026-12-08,Claude,lowest price shown on discover listing
-TR094,T072,from (listing),10000,1,N,current,https://tix.africa/discover/adireoyato,2026-12-08,Claude,lowest price shown on discover listing
-TR095,T073,from (listing),0,1,N,current,https://tix.africa/discover/relaxlisteningparty,2026-12-08,Claude,lowest price shown on discover listing
-TR096,T077,from (listing),48700,1,N,current,https://tix.africa/discover/aanu-afro-arts-sip,2026-12-08,Claude,lowest price shown on discover listing
-TR097,T078,from (listing),10900,1,N,current,https://tix.africa/discover/jersey-party-1-o,2026-12-08,Claude,lowest price shown on discover listing
-TR098,T079,from (listing),14680,1,N,current,https://tix.africa/discover/trivia32,2026-12-08,Claude,lowest price shown on discover listing
-TR099,T080,from (listing),48700,1,N,current,https://tix.africa/discover/floating-frequencies,2026-12-08,Claude,lowest price shown on discover listing
-TR100,T081,from (listing),,1,Y,current,https://tix.africa/discover/lagoscarnival,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR101,T082,from (listing),54100,1,N,current,https://tix.africa/discover/thedeependpoolparty,2026-12-08,Claude,lowest price shown on discover listing
-TR102,T083,from (listing),16300,1,N,current,https://tix.africa/discover/slick-lagos,2026-12-08,Claude,lowest price shown on discover listing
-TR103,T084,from (listing),0,1,N,current,https://tix.africa/discover/chulo-uncensored-5,2026-12-08,Claude,lowest price shown on discover listing
-TR104,T086,from (listing),20000,1,N,current,https://tix.africa/discover/wicked-exclusive-rooftop-party,2026-12-08,Claude,lowest price shown on discover listing
-TR105,T088,from (listing),5000,1,N,current,https://tix.africa/discover/wotdboifinn,2026-12-08,Claude,lowest price shown on discover listing
-TR106,T090,from (listing),4400,1,N,current,https://tix.africa/discover/soakcity,2026-12-08,Claude,lowest price shown on discover listing
-TR107,T092,from (listing),21700,1,N,current,https://tix.africa/discover/wine-rave-6e296460,2026-12-08,Claude,lowest price shown on discover listing
-TR108,T093,from (listing),5000,1,N,current,https://tix.africa/discover/wotdoutsiders,2026-12-08,Claude,lowest price shown on discover listing
-TR109,T096,from (listing),5000,1,N,current,https://tix.africa/discover/wotd-the-linkupdon,2026-12-08,Claude,lowest price shown on discover listing
-TR110,T097,from (listing),3340,1,N,current,https://tix.africa/discover/mafdeeplayground,2026-12-08,Claude,lowest price shown on discover listing
-TR111,T099,from (listing),0,1,N,current,https://tix.africa/discover/no-rules-ee6699cd,2026-12-08,Claude,lowest price shown on discover listing
-TR112,T101,from (listing),5000,1,N,current,https://tix.africa/discover/anightinvenus,2026-12-08,Claude,lowest price shown on discover listing
-TR113,T103,from (listing),27100,1,N,current,https://tix.africa/discover/waves-vibes,2026-12-08,Claude,lowest price shown on discover listing
-TR114,T104,from (listing),7000,1,N,current,https://tix.africa/discover/ciaga-s-list-lagos,2026-12-08,Claude,lowest price shown on discover listing
-TR115,T106,from (listing),30000,1,N,current,https://tix.africa/discover/visionboarding,2026-12-08,Claude,lowest price shown on discover listing
-TR116,T107,from (listing),10900,1,N,current,https://tix.africa/discover/hypewolffest,2026-12-08,Claude,lowest price shown on discover listing
-TR117,T109,from (listing),0,1,N,current,https://tix.africa/discover/rave-at-sunset,2026-12-08,Claude,lowest price shown on discover listing
-TR118,T111,from (listing),16300,1,N,current,https://tix.africa/discover/dsr,2026-12-08,Claude,lowest price shown on discover listing
-TR119,T113,from (listing),3000,1,N,current,https://tix.africa/discover/mora,2026-12-08,Claude,lowest price shown on discover listing
-TR120,T114,from (listing),9280,1,N,current,https://tix.africa/discover/sunset-at-amah-s2-ep3-v7tkuo,2026-12-08,Claude,lowest price shown on discover listing
-TR121,T116,from (listing),0,1,N,current,https://tix.africa/discover/outside-with-d-e-q-31c5f364,2026-12-08,Claude,lowest price shown on discover listing
-TR122,T118,from (listing),5500,1,N,current,https://tix.africa/discover/the-good-old-days-millennial-edition,2026-12-08,Claude,lowest price shown on discover listing
-TR123,T119,from (listing),,1,Y,current,https://tix.africa/discover/mhqlagos,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR124,T120,from (listing),162100,1,N,current,https://tix.africa/discover/yinka-davies-limited-edition-c74d413c,2026-12-08,Claude,lowest price shown on discover listing
-TR125,T121,from (listing),,1,Y,current,https://tix.africa/discover/bake-n-sip,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR126,T122,from (listing),,1,Y,current,https://tix.africa/discover/jersey-party-1-0,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR127,T123,from (listing),27100,1,N,current,https://tix.africa/discover/vibrans-holiday-hangout,2026-12-08,Claude,lowest price shown on discover listing
-TR128,T124,from (listing),27100,1,N,current,https://tix.africa/discover/vibranseventshangout,2026-12-08,Claude,lowest price shown on discover listing
-TR129,T125,from (listing),0,1,N,current,https://tix.africa/discover/cookforpeacefestival,2026-12-08,Claude,lowest price shown on discover listing
-TR130,T127,from (listing),37900,1,N,current,https://tix.africa/discover/the-cocktail-jockey-sip-paint-,2026-12-08,Claude,lowest price shown on discover listing
-TR131,T129,from (listing),5500,1,N,current,https://tix.africa/discover/my-music-my-city,2026-12-08,Claude,lowest price shown on discover listing
-TR132,T130,from (listing),3340,1,N,current,https://tix.africa/discover/detty-splash-pool-party-2026,2026-12-08,Claude,lowest price shown on discover listing
-TR133,T131,from (listing),0,1,N,current,https://tix.africa/discover/ar-tty-par-tty-1-0-4b59f9c7-24,2026-12-08,Claude,lowest price shown on discover listing
-TR134,T132,from (listing),12000,1,N,current,https://tix.africa/discover/paint-and-vibes-paint-sip-be-m,2026-12-08,Claude,lowest price shown on discover listing
-TR135,T133,from (listing),0,1,N,current,https://tix.africa/discover/thepocpopup,2026-12-08,Claude,lowest price shown on discover listing
-TR136,T134,from (listing),37900,1,N,current,https://tix.africa/discover/craft-club-vol-1,2026-12-08,Claude,lowest price shown on discover listing
-TR137,T135,from (listing),0,1,N,current,https://tix.africa/discover/dinneratthechris,2026-12-08,Claude,lowest price shown on discover listing
-TR138,T136,from (listing),4960,1,N,current,https://tix.africa/discover/soundrise-uncovered-present-pa,2026-12-08,Claude,lowest price shown on discover listing
-TR139,T138,from (listing),0,1,N,current,https://tix.africa/discover/gen-zee-night-end-of-the-year-,2026-12-08,Claude,lowest price shown on discover listing
-TR140,T139,from (listing),19540,1,N,current,https://tix.africa/discover/cloudd-sessions,2026-12-08,Claude,lowest price shown on discover listing
-TR141,T140,from (listing),32500,1,N,current,https://tix.africa/discover/faddothegreat-live,2026-12-08,Claude,lowest price shown on discover listing
-TR142,T141,from (listing),5000,1,N,current,https://tix.africa/discover/pitch-invasion,2026-12-08,Claude,lowest price shown on discover listing
-TR143,T143,from (listing),250000,1,N,current,https://tix.africa/discover/terra-firma,2026-12-08,Claude,lowest price shown on discover listing
-TR144,T145,from (listing),129700,1,N,current,https://tix.africa/discover/bubus-boobies,2026-12-08,Claude,lowest price shown on discover listing
-TR145,T146,from (listing),10000,1,N,current,https://tix.africa/discover/livesound,2026-12-08,Claude,lowest price shown on discover listing
-TR146,T147,from (listing),5000,1,N,current,https://tix.africa/discover/wotdlinkup,2026-12-08,Claude,lowest price shown on discover listing
-TR147,T148,from (listing),10900,1,N,current,https://tix.africa/discover/waves-after-dark,2026-12-08,Claude,lowest price shown on discover listing
-TR148,T150,from (listing),32500,1,N,current,https://tix.africa/discover/sikiboi-presents-sick-of-this-,2026-12-08,Claude,lowest price shown on discover listing
-TR149,T151,from (listing),,1,Y,current,https://tix.africa/discover/dj-juno-s-basement-live-set-la,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR150,T154,from (listing),70000,1,N,current,https://tix.africa/discover/a-seat-at-my-table,2026-12-08,Claude,lowest price shown on discover listing
-TR151,T155,from (listing),1720,1,N,current,https://tix.africa/discover/last-water-splash-of-the-year,2026-12-08,Claude,lowest price shown on discover listing
-TR152,T156,from (listing),27100,1,N,current,https://tix.africa/discover/flc-2,2026-12-08,Claude,lowest price shown on discover listing
-TR153,T161,from (listing),2800,1,N,current,https://tix.africa/discover/gameon,2026-12-08,Claude,lowest price shown on discover listing
-TR154,T163,from (listing),24940,1,N,current,https://tix.africa/discover/anovaexperience,2026-12-08,Claude,lowest price shown on discover listing
-TR155,T164,from (listing),54100,1,N,current,https://tix.africa/discover/orchestracarolbyferan,2026-12-08,Claude,lowest price shown on discover listing
-TR156,T166,from (listing),20000,1,N,current,https://tix.africa/discover/9yards-live,2026-12-08,Claude,lowest price shown on discover listing
-TR157,T168,from (listing),6580,1,N,current,https://tix.africa/discover/b3amgalaxy3,2026-12-08,Claude,lowest price shown on discover listing
-TR158,T170,from (listing),10900,1,N,current,https://tix.africa/discover/unbotheredtheexperience,2026-12-08,Claude,lowest price shown on discover listing
-TR159,T171,from (listing),125000,1,N,current,https://tix.africa/discover/themoodtable,2026-12-08,Claude,lowest price shown on discover listing
-TR160,T175,from (listing),,1,Y,current,https://tix.africa/discover/sound-over-sight,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR161,T176,from (listing),7300,1,N,current,https://tix.africa/discover/ollyroom_freemespace,2026-12-08,Claude,lowest price shown on discover listing
-TR162,T177,from (listing),0,1,N,current,https://tix.africa/discover/vibe-city-part-1,2026-12-08,Claude,lowest price shown on discover listing
-TR163,T178,from (listing),10000,1,N,current,https://tix.africa/discover/4-back-to-bethlehem-3-0-the-pr,2026-12-08,Claude,lowest price shown on discover listing
-TR164,T179,from (listing),10000,1,N,current,https://tix.africa/discover/3back-to-bethlehem-3-0-the-pro,2026-12-08,Claude,lowest price shown on discover listing
-TR165,T181,from (listing),10000,1,N,current,https://tix.africa/discover/2back-to-bethlehem-3-0-the-pro,2026-12-08,Claude,lowest price shown on discover listing
-TR166,T182,from (listing),0,1,N,current,https://tix.africa/discover/detty-vibez,2026-12-08,Claude,lowest price shown on discover listing
-TR167,T184,from (listing),10000,1,N,current,https://tix.africa/discover/backtobethlehem,2026-12-08,Claude,lowest price shown on discover listing
-TR168,T185,from (listing),23860,1,N,current,https://tix.africa/discover/the-one-where-we-call-it-a-wra,2026-12-08,Claude,lowest price shown on discover listing
-TR169,T186,from (listing),0,1,N,current,https://tix.africa/discover/themoodmarket,2026-12-08,Claude,lowest price shown on discover listing
-TR170,T187,from (listing),3000,1,N,current,https://tix.africa/discover/bmw-xmas-autofest,2026-12-08,Claude,lowest price shown on discover listing
-TR171,T191,from (listing),54100,1,N,current,https://tix.africa/discover/chef-taylor-s-christmas-bbq,2026-12-08,Claude,lowest price shown on discover listing
-TR172,T192,from (listing),5500,1,N,current,https://tix.africa/discover/beam-x-friends,2026-12-08,Claude,lowest price shown on discover listing
-TR173,T193,from (listing),2000,1,N,current,https://tix.africa/discover/pilates-in-the-park,2026-12-08,Claude,lowest price shown on discover listing
-TR174,T194,from (listing),5500,1,N,current,https://tix.africa/discover/pool-party,2026-12-08,Claude,lowest price shown on discover listing
-TR175,T196,from (listing),6040,1,N,current,https://tix.africa/discover/thesilverspanglepopup,2026-12-08,Claude,lowest price shown on discover listing
-TR176,T199,from (listing),11250,1,N,current,https://tix.africa/discover/bubuland2026whatayear,2026-12-08,Claude,lowest price shown on discover listing
-TR177,T200,from (listing),50000,1,N,current,https://tix.africa/discover/detty-december-3094ec51-8462-4,2026-12-08,Claude,lowest price shown on discover listing
-TR178,T201,from (listing),6580,1,N,current,https://tix.africa/discover/lagos-vibe-in-silence-1-0,2026-12-08,Claude,lowest price shown on discover listing
-TR179,T203,from (listing),10000,1,N,current,https://tix.africa/discover/derachelxperiencevol59jaeditio,2026-12-08,Claude,lowest price shown on discover listing
-TR180,T204,from (listing),10900,1,N,current,https://tix.africa/discover/dettydecemberhouseparty,2026-12-08,Claude,lowest price shown on discover listing
-TR181,T205,from (listing),150000,1,N,current,https://tix.africa/discover/wheatbaker-christmas-lunch-3fc,2026-12-08,Claude,lowest price shown on discover listing
-TR182,T206,from (listing),15000,1,N,current,https://tix.africa/discover/artafterdarkwithliya,2026-12-08,Claude,lowest price shown on discover listing
-TR183,T207,from (listing),0,1,N,current,https://tix.africa/discover/the-manger-festival-95368055-d,2026-12-08,Claude,lowest price shown on discover listing
-TR184,T208,from (listing),35000,1,N,current,https://tix.africa/discover/pages-and-pinewine,2026-12-08,Claude,lowest price shown on discover listing
-TR185,T209,from (listing),1180,1,N,current,https://tix.africa/discover/naobs,2026-12-08,Claude,lowest price shown on discover listing
-TR186,T214,from (listing),37900,1,N,current,https://tix.africa/discover/livewellbewellfest,2026-12-08,Claude,lowest price shown on discover listing
-TR187,T215,from (listing),14680,1,N,current,https://tix.africa/discover/black-women-in-bloom,2026-12-08,Claude,lowest price shown on discover listing
-TR188,T216,from (listing),10900,1,N,current,https://tix.africa/discover/the-countdown-new-year-s-eve,2026-12-08,Claude,lowest price shown on discover listing
-TR189,T218,from (listing),80000,1,N,current,https://tix.africa/discover/grwu,2026-12-08,Claude,lowest price shown on discover listing
-TR190,T219,from (listing),5500,1,N,current,https://tix.africa/discover/the-shrine-end-of-year-concert,2026-12-08,Claude,lowest price shown on discover listing
-TR191,T220,from (listing),4420,1,N,current,https://tix.africa/discover/mipexp,2026-12-08,Claude,lowest price shown on discover listing
-TR192,T221,from (listing),10000,1,N,current,https://tix.africa/discover/degameoflagos,2026-12-08,Claude,lowest price shown on discover listing
-TR193,T223,from (listing),25000,1,N,current,https://tix.africa/discover/lagos-crypto-party,2026-12-08,Claude,lowest price shown on discover listing
-TR194,T226,from (listing),10900,1,N,current,https://tix.africa/discover/liya-s-art-after-dark-the-show,2026-12-08,Claude,lowest price shown on discover listing
-TR195,T231,from (listing),21700,1,N,current,https://tix.africa/discover/who-gives-this-bride-lkmdqq,2026-12-08,Claude,lowest price shown on discover listing
-TR196,T232,from (listing),21700,1,N,current,https://tix.africa/discover/who-gives-this-bride-eucoyf,2026-12-08,Claude,lowest price shown on discover listing
-TR197,T233,from (listing),21700,1,N,current,https://tix.africa/discover/who-gives-this-bride-ovmuou,2026-12-08,Claude,lowest price shown on discover listing
-TR198,T234,from (listing),21700,1,N,current,https://tix.africa/discover/who-gives-this-bride-avulv9,2026-12-08,Claude,lowest price shown on discover listing
-TR199,T235,from (listing),21700,1,N,current,https://tix.africa/discover/the-lagos-royale-the-december-,2026-12-08,Claude,lowest price shown on discover listing
-TR200,T236,from (listing),10900,1,N,current,https://tix.africa/discover/finger-food-fest-by-tami-s-2-0,2026-12-08,Claude,lowest price shown on discover listing
-TR201,T239,from (listing),54100,1,N,current,https://tix.africa/discover/pretty-girls-love-yoga,2026-12-08,Claude,lowest price shown on discover listing
-TR202,T240,from (listing),21700,1,N,current,https://tix.africa/discover/bandageetuk,2026-12-08,Claude,lowest price shown on discover listing
-TR203,T241,from (listing),65000,1,N,current,https://tix.africa/discover/crochet-sip-hooked-by-lade-x-i,2026-12-08,Claude,lowest price shown on discover listing
-TR204,T242,from (listing),20000,1,N,current,https://tix.africa/discover/stravafestival,2026-12-08,Claude,lowest price shown on discover listing
-TR205,T243,from (listing),45000,1,N,current,https://tix.africa/discover/christmas-paint-and-sip,2026-12-08,Claude,lowest price shown on discover listing
-TR206,T245,from (listing),3000,1,N,current,https://tix.africa/discover/xpensive-vibes-show-season-2-5,2026-12-08,Claude,lowest price shown on discover listing
-TR207,T247,from (listing),85000,1,N,current,https://tix.africa/discover/the-glam-social,2026-12-08,Claude,lowest price shown on discover listing
-TR208,T250,from (listing),18460,1,N,current,https://tix.africa/discover/classicladieshangout,2026-12-08,Claude,lowest price shown on discover listing
-TR209,T253,from (listing),55000,1,N,current,https://tix.africa/discover/tasting-with-chef-naomi,2026-12-08,Claude,lowest price shown on discover listing
-TR210,T255,from (listing),27100,1,N,current,https://tix.africa/discover/bendandwahala,2026-12-08,Claude,lowest price shown on discover listing
-TR211,T259,from (listing),3340,1,N,current,https://tix.africa/discover/haywon-s-rave-party,2026-12-08,Claude,lowest price shown on discover listing
-TR212,T260,from (listing),5000,1,N,current,https://tix.africa/discover/fws-rave-party,2026-12-08,Claude,lowest price shown on discover listing
-TR213,T262,from (listing),2260,1,N,current,https://tix.africa/discover/vibecruserparty,2026-12-08,Claude,lowest price shown on discover listing
-TR214,T263,from (listing),0,1,N,current,https://tix.africa/discover/waves-republic-sessions-fashio,2026-12-08,Claude,lowest price shown on discover listing
-TR215,T264,from (listing),0,1,N,current,https://tix.africa/discover/2nd-edition-rainbow-fingers-gu,2026-12-08,Claude,lowest price shown on discover listing
-TR216,T265,from (listing),3340,1,N,current,https://tix.africa/discover/masked_affair,2026-12-08,Claude,lowest price shown on discover listing
-TR217,T271,from (listing),5500,1,N,current,https://tix.africa/discover/handp_party,2026-12-08,Claude,lowest price shown on discover listing
-TR218,T272,from (listing),13060,1,N,current,https://tix.africa/discover/kwaghir4,2026-12-08,Claude,lowest price shown on discover listing
-TR219,T273,from (listing),8500,1,N,current,https://tix.africa/discover/reezy-bee-beach-party-event,2026-12-08,Claude,lowest price shown on discover listing
-TR220,T274,from (listing),100000,1,N,current,https://tix.africa/discover/the-white-party-infinity,2026-12-08,Claude,lowest price shown on discover listing
-TR221,T275,from (listing),0,1,N,current,https://tix.africa/discover/waves-republic-sessions-fashio-lagos,2026-12-08,Claude,lowest price shown on discover listing
-TR222,T276,from (listing),0,1,N,current,https://tix.africa/discover/kay-money-homecoming-concert-2,2026-12-08,Claude,lowest price shown on discover listing
-TR223,T278,from (listing),35000,1,N,current,https://tix.africa/discover/firestarterthemusical,2026-12-08,Claude,lowest price shown on discover listing
-TR224,T280,from (listing),5000,1,N,current,https://tix.africa/discover/joker-s-night-party,2026-12-08,Claude,lowest price shown on discover listing
-TR225,T281,from (listing),5500,1,N,current,https://tix.africa/discover/joker-s-night,2026-12-08,Claude,lowest price shown on discover listing
-TR226,T284,from (listing),7660,1,N,current,https://tix.africa/discover/smilefestngtimecapsule,2026-12-08,Claude,lowest price shown on discover listing
-TR227,T285,from (listing),10900,1,N,current,https://tix.africa/discover/apartmentboytics,2026-12-08,Claude,lowest price shown on discover listing
-TR228,T290,from (listing),32500,1,N,current,https://tix.africa/discover/fashionfloat,2026-12-08,Claude,lowest price shown on discover listing
-TR229,T292,from (listing),8740,1,N,current,https://tix.africa/discover/obulesplashfest,2026-12-08,Claude,lowest price shown on discover listing
-TR230,T301,from (listing),0,1,N,current,https://tix.africa/discover/afrosundownxolekuraveoutside,2026-12-08,Claude,lowest price shown on discover listing
-TR231,T302,from (listing),38440,1,N,current,https://tix.africa/discover/obi-a-e,2026-12-08,Claude,lowest price shown on discover listing
-TR232,T303,from (listing),14140,1,N,current,https://tix.africa/discover/decembermovienight,2026-12-08,Claude,lowest price shown on discover listing
-TR233,T305,from (listing),8000,1,N,current,https://tix.africa/discover/bad-boujee-10c683d9,2026-12-08,Claude,lowest price shown on discover listing
-TR234,T306,from (listing),20000,1,N,current,https://tix.africa/discover/ocean-sound-tidal-nights-bonfi,2026-12-08,Claude,lowest price shown on discover listing
-TR235,T307,from (listing),10900,1,N,current,https://tix.africa/discover/liddv4launchparty,2026-12-08,Claude,lowest price shown on discover listing
-TR236,T309,from (listing),10000,1,N,current,https://tix.africa/discover/detty-december-mainland-apt-pa,2026-12-08,Claude,lowest price shown on discover listing
-TR237,T310,from (listing),27100,1,N,current,https://tix.africa/discover/tourfrikaquarave,2026-12-08,Claude,lowest price shown on discover listing
-TR238,T314,from (listing),21700,1,N,current,https://tix.africa/discover/udsyachtparty,2026-12-08,Claude,lowest price shown on discover listing
-TR239,T315,from (listing),15000,1,N,current,https://tix.africa/discover/beach-party-9f47d0bb,2026-12-08,Claude,lowest price shown on discover listing
-TR240,T316,from (listing),8000,1,N,current,https://tix.africa/discover/water-splash-party2027,2026-12-08,Claude,lowest price shown on discover listing
-TR241,T317,from (listing),7500,1,N,current,https://tix.africa/discover/the-enigma-experience-peaceful,2026-12-08,Claude,lowest price shown on discover listing
-TR242,T319,from (listing),,1,Y,current,https://tix.africa/discover/no-fronting-and-co,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR243,T325,from (listing),14680,1,N,current,https://tix.africa/discover/the-noisy-book-club-s-end-of-t,2026-12-08,Claude,lowest price shown on discover listing
-TR244,T326,from (listing),0,1,N,current,https://tix.africa/discover/inner-circle-the-praise-affair,2026-12-08,Claude,lowest price shown on discover listing
-TR245,T327,from (listing),7000,1,N,current,https://tix.africa/discover/molooutrage,2026-12-08,Claude,lowest price shown on discover listing
-TR246,T328,from (listing),8000,1,N,current,https://tix.africa/discover/soycityhomecoming,2026-12-08,Claude,lowest price shown on discover listing
-TR247,T329,from (listing),10900,1,N,current,https://tix.africa/discover/pm2am-the-finale,2026-12-08,Claude,lowest price shown on discover listing
-TR248,T330,from (listing),10900,1,N,current,https://tix.africa/discover/pm2am-x-afroverified-sweet-n-r,2026-12-08,Claude,lowest price shown on discover listing
-TR249,T332,from (listing),5000,1,N,current,https://tix.africa/discover/hoodgrillchill,2026-12-08,Claude,lowest price shown on discover listing
-TR250,T334,from (listing),10900,1,N,current,https://tix.africa/discover/pm2am-x-afrofete-tropicana,2026-12-08,Claude,lowest price shown on discover listing
-TR251,T337,from (listing),43300,1,N,current,https://tix.africa/discover/phaytesailingaffair,2026-12-08,Claude,lowest price shown on discover listing
-TR252,T338,from (listing),73540,1,N,current,https://tix.africa/discover/abe-2026-casino-royale,2026-12-08,Claude,lowest price shown on discover listing
-TR253,T340,from (listing),10000,1,N,current,https://tix.africa/discover/liveforever26,2026-12-08,Claude,lowest price shown on discover listing
-TR254,T341,from (listing),,1,Y,current,https://tix.africa/discover/thepremise,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown"
-TR255,T342,from (listing),2000,1,N,current,https://tix.africa/discover/polargames,2026-12-08,Claude,lowest price shown on discover listing
-TR256,T343,from (listing),2800,1,N,current,https://tix.africa/discover/trenchxmas,2026-12-08,Claude,lowest price shown on discover listing
-TR257,T345,from (listing),32500,1,N,current,https://tix.africa/discover/girlmas,2026-12-08,Claude,lowest price shown on discover listing
-TR258,T347,from (listing),20350,1,N,current,https://tix.africa/discover/blac-haus,2026-12-08,Claude,lowest price shown on discover listing
-TR259,T348,from (listing),5500,1,N,current,https://tix.africa/discover/szn-picnic-we-outside-fr,2026-12-08,Claude,lowest price shown on discover listing
-TR260,T360,from (listing),27100,1,N,current,https://tix.africa/discover/graititudeconcert2026,2026-12-08,Claude,lowest price shown on discover listing
-TR261,T361,from (listing),7660,1,N,current,https://tix.africa/discover/aqua-night-vol-1,2026-12-08,Claude,lowest price shown on discover listing
-TR262,T363,from (listing),16300,1,N,current,https://tix.africa/discover/ecverse,2026-12-08,Claude,lowest price shown on discover listing
-TR263,T364,from (listing),0,1,N,current,https://tix.africa/discover/anadu-art-fair,2026-12-08,Claude,lowest price shown on discover listing
-TR264,T368,from (listing),14680,1,N,current,https://tix.africa/discover/ohemgee-faaji-friday-8-0,2026-12-08,Claude,lowest price shown on discover listing
-TR265,T370,from (listing),7000,1,N,current,https://tix.africa/discover/chemmie-s-haven-1-0-live,2026-12-08,Claude,lowest price shown on discover listing
+tier_id,event_id,tier_name,tier_type,price_ngn,admits,sold_out,price_phase,listing_url,date_recorded,recorded_by,notes,price_original,currency_original,fx_rate_id
+TR001,H002,"from (listing, 2-day pass)",ticket,30000,1,N,current,https://tix.dot360.co/event/antag-fest-lagos,2026-12-08,Claude,,,,
+TR002,H006,from (reported),ticket,80000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,"price as reported by lists.ng, not the ticket page",,,
+TR003,H009,General Access,ticket,50000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,,,,
+TR004,H009,Golden Circle,ticket,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,,,,
+TR005,H009,VIP Seating,ticket,300000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,,,,
+TR006,H009,Black Table Seat,table,1500000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,16 left,,,
+TR007,H009,Gold Table Seat,table,2200000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,16 left,,,
+TR008,H009,Platinum Table Seat,table,3000000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,16 left,,,
+TR009,H009,Diamond Table Seat,table,3700000,1,N,current,https://tix.dot360.co/event/detty-december-festival-grand-opening-event,2026-12-08,Claude,16 left,,,
+TR010,H011,from (reported),ticket,35000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,"price as reported by lists.ng, not the ticket page",,,
+TR011,H019,General Access,ticket,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark,2026-12-08,Claude,,,,
+TR012,H019,Golden Circle,ticket,70000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark,2026-12-08,Claude,,,,
+TR013,H019,VIP Standing,ticket,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark,2026-12-08,Claude,,,,
+TR014,H020,"from (listing, 2-day pass)",ticket,30000,1,N,current,https://tix.dot360.co/event/float-and-flex,2026-12-08,Claude,,,,
+TR015,H022,General Access,ticket,100000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,price as reported by lists.ng,,,
+TR016,H026,from (listing),ticket,3340,1,N,current,https://tix.africa/discover/badagry-to-the-world-concert-2,2026-12-08,Claude,lowest price shown on Tix Africa discover listing,,,
+TR017,H029,from (reported),ticket,5000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,"price as reported by lists.ng, not the ticket page",,,
+TR018,H030,from (listing),ticket,43300,1,N,current,https://tix.africa/discover/theunexpectedchristmas,2026-12-08,Claude,lowest price shown on Tix Africa discover listing,,,
+TR019,H031,General Access,ticket,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-club-x,2026-12-08,Claude,,,,
+TR020,H031,Golden Circle,ticket,70000,1,N,current,https://tix.dot360.co/event/detty-december-festival-club-x,2026-12-08,Claude,,,,
+TR021,H031,VIP Seating,ticket,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-club-x,2026-12-08,Claude,,,,
+TR022,H033,Early Bird Wave II,ticket,30000,1,Y,early bird,https://tix.dot360.co/event/lauryn-hill-ft-wyclef-jean-yg-marley-zion-marley,2026-12-08,Claude,shown as Sold out,,,
+TR023,H033,General Access,ticket,50000,1,N,current,https://tix.dot360.co/event/lauryn-hill-ft-wyclef-jean-yg-marley-zion-marley,2026-12-08,Claude,,,,
+TR024,H033,Golden Circle,ticket,150000,1,N,current,https://tix.dot360.co/event/lauryn-hill-ft-wyclef-jean-yg-marley-zion-marley,2026-12-08,Claude,,,,
+TR025,H033,VIP Seating,ticket,300000,1,N,current,https://tix.dot360.co/event/lauryn-hill-ft-wyclef-jean-yg-marley-zion-marley,2026-12-08,Claude,,,,
+TR026,H035,from (reported),ticket,50000,1,N,reported,https://lists.ng/detty-december-2026-every-concert-date-and-venue/,2026-12-08,Claude,"price as reported by lists.ng, not the ticket page",,,
+TR027,H041,from (listing),ticket,30000,1,N,current,https://tix.africa/discover/hwttickets,2026-12-08,Claude,lowest price shown on Tix Africa discover listing,,,
+TR028,H042,General Access,ticket,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-village-nights-1-copy,2026-12-08,Claude,,,,
+TR029,H042,Golden Circle,ticket,70000,1,N,current,https://tix.dot360.co/event/detty-december-festival-village-nights-1-copy,2026-12-08,Claude,,,,
+TR030,H042,VIP Standing,ticket,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-village-nights-1-copy,2026-12-08,Claude,,,,
+TR031,H044,Early Bird,ticket,10000,1,Y,early bird,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special,2026-12-08,Claude,shown as Sold out,,,
+TR032,H044,General Access,ticket,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special,2026-12-08,Claude,,,,
+TR033,H044,Golden Circle,ticket,75000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special,2026-12-08,Claude,,,,
+TR034,H044,VIP,ticket,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special,2026-12-08,Claude,,,,
+TR035,H045,General Access,ticket,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special-copy,2026-12-08,Claude,,,,
+TR036,H045,Golden Circle,ticket,80000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special-copy,2026-12-08,Claude,,,,
+TR037,H045,VIP Seating,ticket,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-christmas-eve-special-copy,2026-12-08,Claude,,,,
+TR038,H052,Early Bird,ticket,30000,1,Y,early bird,https://tix.dot360.co/event/detty-december-fest-ft-summer-walker,2026-12-08,Claude,shown as Sold out,,,
+TR039,H052,General Access,ticket,50000,1,N,current,https://tix.dot360.co/event/detty-december-fest-ft-summer-walker,2026-12-08,Claude,,,,
+TR040,H052,Golden Circle,ticket,150000,1,N,current,https://tix.dot360.co/event/detty-december-fest-ft-summer-walker,2026-12-08,Claude,,,,
+TR041,H052,VIP Seating,ticket,300000,1,N,current,https://tix.dot360.co/event/detty-december-fest-ft-summer-walker,2026-12-08,Claude,,,,
+TR042,H053,Early Bird,ticket,30000,1,Y,early bird,https://tix.dot360.co/event/young-thug,2026-12-08,Claude,shown as Sold out,,,
+TR043,H053,General Access,ticket,50000,1,N,current,https://tix.dot360.co/event/young-thug,2026-12-08,Claude,,,,
+TR044,H053,Golden Circle,ticket,150000,1,N,current,https://tix.dot360.co/event/young-thug,2026-12-08,Claude,,,,
+TR045,H053,VIP Seating,ticket,300000,1,N,current,https://tix.dot360.co/event/young-thug,2026-12-08,Claude,,,,
+TR046,H056,General Access,ticket,25000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark-copy,2026-12-08,Claude,,,,
+TR047,H056,Golden Circle,ticket,70000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark-copy,2026-12-08,Claude,,,,
+TR048,H056,VIP Standing,ticket,150000,1,N,current,https://tix.dot360.co/event/detty-december-festival-detty-after-dark-copy,2026-12-08,Claude,,,,
+TR049,H074,from (reported),ticket,20000,1,N,reported,https://www.dirtydecember.info/events/event-lagos-nigeria-whip-charm-a-creative-detty-december-experience,2026-12-11,Claude,"price as stated on dirtydecember.info: tickets start at N20,000",,,
+TR050,T001,from (listing),ticket,16300,1,N,current,https://tix.africa/discover/vybehous-the-ultimate-rooftop-party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR051,T002,from (listing),ticket,4420,1,N,current,https://tix.africa/discover/pristinesoakersparty,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR052,T004,from (listing),ticket,0,1,N,current,https://tix.africa/discover/kikoshoplagos,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR053,T005,from (listing),ticket,10360,1,N,current,https://tix.africa/discover/the-side-a-experience-02,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR054,T011,from (listing),ticket,13060,1,N,current,https://tix.africa/discover/paintingthrillselnino,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR055,T012,from (listing),ticket,3340,1,N,current,https://tix.africa/discover/solace,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR056,T014,from (listing),ticket,0,1,N,current,https://tix.africa/discover/asonimiss27-ile-odun,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR057,T015,from (listing),ticket,81100,1,N,current,https://tix.africa/discover/all-white-boat-cruise-party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR058,T019,from (listing),ticket,5500,1,N,current,https://tix.africa/discover/apapa-fest,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR059,T020,from (listing),ticket,0,1,N,current,https://tix.africa/discover/mobkilishi-holiday-jam-2026,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR060,T021,from (listing),ticket,0,1,N,current,https://tix.africa/discover/pwa,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR061,T022,from (listing),ticket,25000,1,N,current,https://tix.africa/discover/sip-paint-nautical-pool-edition,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR062,T023,from (listing),ticket,0,1,N,current,https://tix.africa/discover/vanilla-wild-pool-party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR063,T024,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/frequency-detty-december-edition,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR064,T026,from (listing),ticket,,1,Y,current,https://tix.africa/discover/lagos-waves-after-dark-party,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR065,T027,from (listing),ticket,0,1,N,current,https://tix.africa/discover/aparte-ccf,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR066,T029,from (listing),ticket,8740,1,N,current,https://tix.africa/discover/rare-ones-yard,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR067,T030,from (listing),ticket,50000,1,N,current,https://tix.africa/discover/kidcity-kidsmas-koncert,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR068,T031,from (listing),ticket,40060,1,N,current,https://tix.africa/discover/paint-and-play-beach-edition,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR069,T033,from (listing),ticket,140000,1,N,current,https://tix.africa/discover/somethingdifferentwithblox,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR070,T038,from (listing),ticket,40000,1,N,current,https://tix.africa/discover/foundersoffday,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR071,T039,from (listing),ticket,0,1,N,current,https://tix.africa/discover/aftermath,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR072,T040,from (listing),ticket,,1,Y,current,https://tix.africa/discover/ydkm,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR073,T042,from (listing),ticket,62200,1,N,current,https://tix.africa/discover/thekumucircle,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR074,T043,from (listing),ticket,22780,1,N,current,https://tix.africa/discover/maisonandmocha-matchamakingclass,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR075,T045,from (listing),ticket,,1,Y,current,https://tix.africa/discover/sweetees-social-club,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR076,T046,from (listing),ticket,35000,1,N,current,https://tix.africa/discover/reset-sweat-2-0,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR077,T047,from (listing),ticket,50000,1,N,current,https://tix.africa/discover/cpwmof,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR078,T051,from (listing),ticket,0,1,N,current,https://tix.africa/discover/postoffice-the-follow-up,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR079,T054,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/thirstynalia-2026,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR080,T055,from (listing),ticket,21700,1,N,current,https://tix.africa/discover/manniefest,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR081,T056,from (listing),ticket,9100,1,N,current,https://tix.africa/discover/gbedu-and-grooves,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR082,T058,from (listing),ticket,33333,1,N,current,https://tix.africa/discover/blondiesplayroom,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR083,T060,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/theritualofmaking,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR084,T061,from (listing),ticket,0,1,N,current,https://tix.africa/discover/the-playground-lock-off-edition-uage0d,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR085,T062,from (listing),ticket,15000,1,N,current,https://tix.africa/discover/ktgthebrand,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR086,T063,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/ijgbatm8,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR087,T064,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/ijgbatm7,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR088,T065,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/ijgbatm6,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR089,T066,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/ijgbatm5,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR090,T067,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/ijgbatm4,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR091,T068,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/ijgbatm3,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR092,T069,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/ijgbatm2,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR093,T070,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/ijgbatm1,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR094,T071,from (listing),ticket,30000,1,N,current,https://tix.africa/discover/kayyacht01,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR095,T072,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/adireoyato,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR096,T073,from (listing),ticket,0,1,N,current,https://tix.africa/discover/relaxlisteningparty,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR097,T077,from (listing),ticket,48700,1,N,current,https://tix.africa/discover/aanu-afro-arts-sip,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR098,T078,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/jersey-party-1-o,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR099,T079,from (listing),ticket,14680,1,N,current,https://tix.africa/discover/trivia32,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR100,T080,from (listing),ticket,48700,1,N,current,https://tix.africa/discover/floating-frequencies,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR101,T081,from (listing),ticket,,1,Y,current,https://tix.africa/discover/lagoscarnival,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR102,T082,from (listing),ticket,54100,1,N,current,https://tix.africa/discover/thedeependpoolparty,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR103,T083,from (listing),ticket,16300,1,N,current,https://tix.africa/discover/slick-lagos,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR104,T084,from (listing),ticket,0,1,N,current,https://tix.africa/discover/chulo-uncensored-5,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR105,T086,from (listing),ticket,20000,1,N,current,https://tix.africa/discover/wicked-exclusive-rooftop-party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR106,T088,from (listing),ticket,5000,1,N,current,https://tix.africa/discover/wotdboifinn,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR107,T090,from (listing),ticket,4400,1,N,current,https://tix.africa/discover/soakcity,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR108,T092,from (listing),ticket,21700,1,N,current,https://tix.africa/discover/wine-rave-6e296460,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR109,T093,from (listing),ticket,5000,1,N,current,https://tix.africa/discover/wotdoutsiders,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR110,T096,from (listing),ticket,5000,1,N,current,https://tix.africa/discover/wotd-the-linkupdon,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR111,T097,from (listing),ticket,3340,1,N,current,https://tix.africa/discover/mafdeeplayground,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR112,T099,from (listing),ticket,0,1,N,current,https://tix.africa/discover/no-rules-ee6699cd,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR113,T101,from (listing),ticket,5000,1,N,current,https://tix.africa/discover/anightinvenus,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR114,T103,from (listing),ticket,27100,1,N,current,https://tix.africa/discover/waves-vibes,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR115,T104,from (listing),ticket,7000,1,N,current,https://tix.africa/discover/ciaga-s-list-lagos,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR116,T106,from (listing),ticket,30000,1,N,current,https://tix.africa/discover/visionboarding,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR117,T107,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/hypewolffest,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR118,T109,from (listing),ticket,0,1,N,current,https://tix.africa/discover/rave-at-sunset,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR119,T111,from (listing),ticket,16300,1,N,current,https://tix.africa/discover/dsr,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR120,T113,from (listing),ticket,3000,1,N,current,https://tix.africa/discover/mora,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR121,T114,from (listing),ticket,9280,1,N,current,https://tix.africa/discover/sunset-at-amah-s2-ep3-v7tkuo,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR122,T116,from (listing),ticket,0,1,N,current,https://tix.africa/discover/outside-with-d-e-q-31c5f364,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR123,T118,from (listing),ticket,5500,1,N,current,https://tix.africa/discover/the-good-old-days-millennial-edition,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR124,T119,from (listing),ticket,,1,Y,current,https://tix.africa/discover/mhqlagos,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR125,T120,from (listing),ticket,162100,1,N,current,https://tix.africa/discover/yinka-davies-limited-edition-c74d413c,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR126,T121,from (listing),ticket,,1,Y,current,https://tix.africa/discover/bake-n-sip,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR127,T122,from (listing),ticket,,1,Y,current,https://tix.africa/discover/jersey-party-1-0,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR128,T123,from (listing),ticket,27100,1,N,current,https://tix.africa/discover/vibrans-holiday-hangout,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR129,T124,from (listing),ticket,27100,1,N,current,https://tix.africa/discover/vibranseventshangout,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR130,T125,from (listing),ticket,0,1,N,current,https://tix.africa/discover/cookforpeacefestival,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR131,T127,from (listing),ticket,37900,1,N,current,https://tix.africa/discover/the-cocktail-jockey-sip-paint-,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR132,T129,from (listing),ticket,5500,1,N,current,https://tix.africa/discover/my-music-my-city,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR133,T130,from (listing),ticket,3340,1,N,current,https://tix.africa/discover/detty-splash-pool-party-2026,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR134,T131,from (listing),ticket,0,1,N,current,https://tix.africa/discover/ar-tty-par-tty-1-0-4b59f9c7-24,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR135,T132,from (listing),ticket,12000,1,N,current,https://tix.africa/discover/paint-and-vibes-paint-sip-be-m,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR136,T133,from (listing),ticket,0,1,N,current,https://tix.africa/discover/thepocpopup,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR137,T134,from (listing),ticket,37900,1,N,current,https://tix.africa/discover/craft-club-vol-1,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR138,T135,from (listing),ticket,0,1,N,current,https://tix.africa/discover/dinneratthechris,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR139,T136,from (listing),ticket,4960,1,N,current,https://tix.africa/discover/soundrise-uncovered-present-pa,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR140,T138,from (listing),ticket,0,1,N,current,https://tix.africa/discover/gen-zee-night-end-of-the-year-,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR141,T139,from (listing),ticket,19540,1,N,current,https://tix.africa/discover/cloudd-sessions,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR142,T140,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/faddothegreat-live,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR143,T141,from (listing),ticket,5000,1,N,current,https://tix.africa/discover/pitch-invasion,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR144,T143,from (listing),ticket,250000,1,N,current,https://tix.africa/discover/terra-firma,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR145,T145,from (listing),ticket,129700,1,N,current,https://tix.africa/discover/bubus-boobies,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR146,T146,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/livesound,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR147,T147,from (listing),ticket,5000,1,N,current,https://tix.africa/discover/wotdlinkup,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR148,T148,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/waves-after-dark,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR149,T150,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/sikiboi-presents-sick-of-this-,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR150,T151,from (listing),ticket,,1,Y,current,https://tix.africa/discover/dj-juno-s-basement-live-set-la,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR151,T154,from (listing),ticket,70000,1,N,current,https://tix.africa/discover/a-seat-at-my-table,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR152,T155,from (listing),ticket,1720,1,N,current,https://tix.africa/discover/last-water-splash-of-the-year,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR153,T156,from (listing),ticket,27100,1,N,current,https://tix.africa/discover/flc-2,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR154,T161,from (listing),ticket,2800,1,N,current,https://tix.africa/discover/gameon,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR155,T163,from (listing),ticket,24940,1,N,current,https://tix.africa/discover/anovaexperience,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR156,T164,from (listing),ticket,54100,1,N,current,https://tix.africa/discover/orchestracarolbyferan,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR157,T166,from (listing),ticket,20000,1,N,current,https://tix.africa/discover/9yards-live,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR158,T168,from (listing),ticket,6580,1,N,current,https://tix.africa/discover/b3amgalaxy3,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR159,T170,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/unbotheredtheexperience,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR160,T171,from (listing),ticket,125000,1,N,current,https://tix.africa/discover/themoodtable,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR161,T175,from (listing),ticket,,1,Y,current,https://tix.africa/discover/sound-over-sight,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR162,T176,from (listing),ticket,7300,1,N,current,https://tix.africa/discover/ollyroom_freemespace,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR163,T177,from (listing),ticket,0,1,N,current,https://tix.africa/discover/vibe-city-part-1,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR164,T178,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/4-back-to-bethlehem-3-0-the-pr,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR165,T179,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/3back-to-bethlehem-3-0-the-pro,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR166,T181,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/2back-to-bethlehem-3-0-the-pro,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR167,T182,from (listing),ticket,0,1,N,current,https://tix.africa/discover/detty-vibez,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR168,T184,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/backtobethlehem,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR169,T185,from (listing),ticket,23860,1,N,current,https://tix.africa/discover/the-one-where-we-call-it-a-wra,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR170,T186,from (listing),ticket,0,1,N,current,https://tix.africa/discover/themoodmarket,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR171,T187,from (listing),ticket,3000,1,N,current,https://tix.africa/discover/bmw-xmas-autofest,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR172,T191,from (listing),ticket,54100,1,N,current,https://tix.africa/discover/chef-taylor-s-christmas-bbq,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR173,T192,from (listing),ticket,5500,1,N,current,https://tix.africa/discover/beam-x-friends,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR174,T193,from (listing),ticket,2000,1,N,current,https://tix.africa/discover/pilates-in-the-park,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR175,T194,from (listing),ticket,5500,1,N,current,https://tix.africa/discover/pool-party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR176,T196,from (listing),ticket,6040,1,N,current,https://tix.africa/discover/thesilverspanglepopup,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR177,T199,from (listing),ticket,11250,1,N,current,https://tix.africa/discover/bubuland2026whatayear,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR178,T200,from (listing),ticket,50000,1,N,current,https://tix.africa/discover/detty-december-3094ec51-8462-4,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR179,T201,from (listing),ticket,6580,1,N,current,https://tix.africa/discover/lagos-vibe-in-silence-1-0,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR180,T203,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/derachelxperiencevol59jaeditio,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR181,T204,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/dettydecemberhouseparty,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR182,T205,from (listing),ticket,150000,1,N,current,https://tix.africa/discover/wheatbaker-christmas-lunch-3fc,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR183,T206,from (listing),ticket,15000,1,N,current,https://tix.africa/discover/artafterdarkwithliya,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR184,T207,from (listing),ticket,0,1,N,current,https://tix.africa/discover/the-manger-festival-95368055-d,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR185,T208,from (listing),ticket,35000,1,N,current,https://tix.africa/discover/pages-and-pinewine,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR186,T209,from (listing),ticket,1180,1,N,current,https://tix.africa/discover/naobs,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR187,T214,from (listing),ticket,37900,1,N,current,https://tix.africa/discover/livewellbewellfest,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR188,T215,from (listing),ticket,14680,1,N,current,https://tix.africa/discover/black-women-in-bloom,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR189,T216,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/the-countdown-new-year-s-eve,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR190,T218,from (listing),ticket,80000,1,N,current,https://tix.africa/discover/grwu,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR191,T219,from (listing),ticket,5500,1,N,current,https://tix.africa/discover/the-shrine-end-of-year-concert,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR192,T220,from (listing),ticket,4420,1,N,current,https://tix.africa/discover/mipexp,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR193,T221,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/degameoflagos,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR194,T223,from (listing),ticket,25000,1,N,current,https://tix.africa/discover/lagos-crypto-party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR195,T226,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/liya-s-art-after-dark-the-show,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR196,T231,from (listing),ticket,21700,1,N,current,https://tix.africa/discover/who-gives-this-bride-lkmdqq,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR197,T232,from (listing),ticket,21700,1,N,current,https://tix.africa/discover/who-gives-this-bride-eucoyf,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR198,T233,from (listing),ticket,21700,1,N,current,https://tix.africa/discover/who-gives-this-bride-ovmuou,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR199,T234,from (listing),ticket,21700,1,N,current,https://tix.africa/discover/who-gives-this-bride-avulv9,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR200,T235,from (listing),ticket,21700,1,N,current,https://tix.africa/discover/the-lagos-royale-the-december-,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR201,T236,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/finger-food-fest-by-tami-s-2-0,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR202,T239,from (listing),ticket,54100,1,N,current,https://tix.africa/discover/pretty-girls-love-yoga,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR203,T240,from (listing),ticket,21700,1,N,current,https://tix.africa/discover/bandageetuk,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR204,T241,from (listing),ticket,65000,1,N,current,https://tix.africa/discover/crochet-sip-hooked-by-lade-x-i,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR205,T242,from (listing),ticket,20000,1,N,current,https://tix.africa/discover/stravafestival,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR206,T243,from (listing),ticket,45000,1,N,current,https://tix.africa/discover/christmas-paint-and-sip,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR207,T245,from (listing),ticket,3000,1,N,current,https://tix.africa/discover/xpensive-vibes-show-season-2-5,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR208,T247,from (listing),ticket,85000,1,N,current,https://tix.africa/discover/the-glam-social,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR209,T250,from (listing),ticket,18460,1,N,current,https://tix.africa/discover/classicladieshangout,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR210,T253,from (listing),ticket,55000,1,N,current,https://tix.africa/discover/tasting-with-chef-naomi,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR211,T255,from (listing),ticket,27100,1,N,current,https://tix.africa/discover/bendandwahala,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR212,T259,from (listing),ticket,3340,1,N,current,https://tix.africa/discover/haywon-s-rave-party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR213,T260,from (listing),ticket,5000,1,N,current,https://tix.africa/discover/fws-rave-party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR214,T262,from (listing),ticket,2260,1,N,current,https://tix.africa/discover/vibecruserparty,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR215,T263,from (listing),ticket,0,1,N,current,https://tix.africa/discover/waves-republic-sessions-fashio,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR216,T264,from (listing),ticket,0,1,N,current,https://tix.africa/discover/2nd-edition-rainbow-fingers-gu,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR217,T265,from (listing),ticket,3340,1,N,current,https://tix.africa/discover/masked_affair,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR218,T271,from (listing),ticket,5500,1,N,current,https://tix.africa/discover/handp_party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR219,T272,from (listing),ticket,13060,1,N,current,https://tix.africa/discover/kwaghir4,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR220,T273,from (listing),ticket,8500,1,N,current,https://tix.africa/discover/reezy-bee-beach-party-event,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR221,T274,from (listing),ticket,100000,1,N,current,https://tix.africa/discover/the-white-party-infinity,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR222,T275,from (listing),ticket,0,1,N,current,https://tix.africa/discover/waves-republic-sessions-fashio-lagos,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR223,T276,from (listing),ticket,0,1,N,current,https://tix.africa/discover/kay-money-homecoming-concert-2,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR224,T278,from (listing),ticket,35000,1,N,current,https://tix.africa/discover/firestarterthemusical,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR225,T280,from (listing),ticket,5000,1,N,current,https://tix.africa/discover/joker-s-night-party,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR226,T281,from (listing),ticket,5500,1,N,current,https://tix.africa/discover/joker-s-night,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR227,T284,from (listing),ticket,7660,1,N,current,https://tix.africa/discover/smilefestngtimecapsule,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR228,T285,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/apartmentboytics,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR229,T290,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/fashionfloat,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR230,T292,from (listing),ticket,8740,1,N,current,https://tix.africa/discover/obulesplashfest,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR231,T301,from (listing),ticket,0,1,N,current,https://tix.africa/discover/afrosundownxolekuraveoutside,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR232,T302,from (listing),ticket,38440,1,N,current,https://tix.africa/discover/obi-a-e,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR233,T303,from (listing),ticket,14140,1,N,current,https://tix.africa/discover/decembermovienight,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR234,T305,from (listing),ticket,8000,1,N,current,https://tix.africa/discover/bad-boujee-10c683d9,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR235,T306,from (listing),ticket,20000,1,N,current,https://tix.africa/discover/ocean-sound-tidal-nights-bonfi,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR236,T307,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/liddv4launchparty,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR237,T309,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/detty-december-mainland-apt-pa,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR238,T310,from (listing),ticket,27100,1,N,current,https://tix.africa/discover/tourfrikaquarave,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR239,T314,from (listing),ticket,21700,1,N,current,https://tix.africa/discover/udsyachtparty,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR240,T315,from (listing),ticket,15000,1,N,current,https://tix.africa/discover/beach-party-9f47d0bb,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR241,T316,from (listing),ticket,8000,1,N,current,https://tix.africa/discover/water-splash-party2027,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR242,T317,from (listing),ticket,7500,1,N,current,https://tix.africa/discover/the-enigma-experience-peaceful,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR243,T319,from (listing),ticket,,1,Y,current,https://tix.africa/discover/no-fronting-and-co,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR244,T325,from (listing),ticket,14680,1,N,current,https://tix.africa/discover/the-noisy-book-club-s-end-of-t,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR245,T326,from (listing),ticket,0,1,N,current,https://tix.africa/discover/inner-circle-the-praise-affair,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR246,T327,from (listing),ticket,7000,1,N,current,https://tix.africa/discover/molooutrage,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR247,T328,from (listing),ticket,8000,1,N,current,https://tix.africa/discover/soycityhomecoming,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR248,T329,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/pm2am-the-finale,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR249,T330,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/pm2am-x-afroverified-sweet-n-r,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR250,T332,from (listing),ticket,5000,1,N,current,https://tix.africa/discover/hoodgrillchill,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR251,T334,from (listing),ticket,10900,1,N,current,https://tix.africa/discover/pm2am-x-afrofete-tropicana,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR252,T337,from (listing),ticket,43300,1,N,current,https://tix.africa/discover/phaytesailingaffair,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR253,T338,from (listing),ticket,73540,1,N,current,https://tix.africa/discover/abe-2026-casino-royale,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR254,T340,from (listing),ticket,10000,1,N,current,https://tix.africa/discover/liveforever26,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR255,T341,from (listing),ticket,,1,Y,current,https://tix.africa/discover/thepremise,2026-12-08,Claude,"lowest price shown on discover listing; listing shows Sold Out, price not shown",,,
+TR256,T342,from (listing),ticket,2000,1,N,current,https://tix.africa/discover/polargames,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR257,T343,from (listing),ticket,2800,1,N,current,https://tix.africa/discover/trenchxmas,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR258,T345,from (listing),ticket,32500,1,N,current,https://tix.africa/discover/girlmas,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR259,T347,from (listing),ticket,20350,1,N,current,https://tix.africa/discover/blac-haus,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR260,T348,from (listing),ticket,5500,1,N,current,https://tix.africa/discover/szn-picnic-we-outside-fr,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR261,T360,from (listing),ticket,27100,1,N,current,https://tix.africa/discover/graititudeconcert2026,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR262,T361,from (listing),ticket,7660,1,N,current,https://tix.africa/discover/aqua-night-vol-1,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR263,T363,from (listing),ticket,16300,1,N,current,https://tix.africa/discover/ecverse,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR264,T364,from (listing),ticket,0,1,N,current,https://tix.africa/discover/anadu-art-fair,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR265,T368,from (listing),ticket,14680,1,N,current,https://tix.africa/discover/ohemgee-faaji-friday-8-0,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR266,T370,from (listing),ticket,7000,1,N,current,https://tix.africa/discover/chemmie-s-haven-1-0-live,2026-12-08,Claude,lowest price shown on discover listing,,,
+TR267,N008,from (listing),ticket,8000,1,N,current,https://nairabox.com/events/tiktok-on-the-beach,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR268,N009,from (listing),ticket,30000,1,N,current,https://nairabox.com/events/aj-beach-wellness-experience,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR269,N010,from (listing),ticket,10000,1,N,current,https://nairabox.com/events/the-silent-riot-rave-party,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR270,N011,from (listing),ticket,6000,1,N,current,https://nairabox.com/events/sand-castle-5-0,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR271,N012,from (listing),ticket,10000,1,N,current,https://nairabox.com/events/island-must-dance,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR272,N013,from (listing),ticket,10000,1,N,current,https://nairabox.com/events/offthegrid-x-loud-house,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR273,N014,from (listing),ticket,60000,1,N,current,https://nairabox.com/events/creatives-hangout-with-zig-2-0,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR274,N015,from (listing),ticket,30000,1,N,current,https://nairabox.com/events/movies-on-the-beach-kyma-beach-edition,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR275,N017,from (listing),ticket,10000,1,N,current,https://nairabox.com/events/roadblock2026,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR276,N021,from (listing),ticket,100000,1,N,current,https://nairabox.com/events/theowambeparty,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR277,N025,from (listing),ticket,50000,1,N,current,https://nairabox.com/events/vice-wet-intentions,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR278,N026,from (listing),ticket,0,1,N,current,https://nairabox.com/events/lagos-homecoming,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR279,N028,from (listing),ticket,100000,1,N,current,https://nairabox.com/events/america-meets-nigeria-the-showdown-experience,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR280,N029,from (listing),ticket,7000,1,N,current,https://nairabox.com/events/comic-xmas,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR281,E035,from (listing),ticket,1000,1,N,current,https://nairabox.com/events/experience-louiso-boxing-day,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR282,N034,from (listing),ticket,7500,1,N,current,https://nairabox.com/events/alumni-mega-games-5-5,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR283,N035,from (listing),ticket,5000,1,N,current,https://nairabox.com/events/wild-splash-pool-party,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR284,N036,from (listing),ticket,10000,1,N,current,https://nairabox.com/events/gen-z-fest,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR285,N037,from (listing),ticket,3000,1,N,current,https://nairabox.com/events/ikoyi-block-party,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR286,N039,from (listing),ticket,20000,1,N,current,https://nairabox.com/events/bank-holiday-in-lagos-the-ijgb-edition,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR287,N040,from (listing),ticket,7500,1,N,current,https://nairabox.com/events/contrxl-lagos-homecoming-ijgb-edition,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR288,N041,from (listing),ticket,22500,1,N,current,https://nairabox.com/events/highborns-wet-and-wild-beach-party,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR289,N042,from (listing),ticket,20000,1,N,current,https://nairabox.com/events/the-big-performer-tickets,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR290,N043,from (listing),ticket,20000,1,N,current,https://nairabox.com/events/wavedaze-3-0,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR291,N044,from (listing),ticket,1000,1,N,current,https://nairabox.com/events/lightuplagos,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR292,N045,from (listing),ticket,50000,1,N,current,https://nairabox.com/events/k1-de-ultimate-new-year-fest-6-0,2026-12-12,Claude,lowest price shown on Nairabox listing,,,
+TR293,K001,from (listing),ticket,0,1,N,current,https://getbookt.io/events/club-ijgb-rave-after-hour-loud-lagos-2906,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR294,K002,from (listing),ticket,5550,1,N,current,https://getbookt.io/events/mutual-friends-second-mix,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR295,K004,from (listing),ticket,4500,1,N,current,https://getbookt.io/events/december-funfair,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR296,K005,from (listing),ticket,9166.67,1,N,current,https://getbookt.io/events/silent-disco-party-mainland,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR297,K006,from (listing),ticket,20000,1,N,current,https://getbookt.io/events/dance-and-go-home-x-westway-one-night-in-lagos,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR298,K007,from (listing),ticket,0,1,N,current,https://getbookt.io/events/jama-brunch-lagos,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR299,K008,from (listing),ticket,15000,1,N,current,https://getbookt.io/events/afrofit-lagos-2853,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR300,K009,from (listing),ticket,10000,1,N,current,https://getbookt.io/events/bpm-ctrl-avant-garde,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR301,K010,from (listing),ticket,0,1,N,current,https://getbookt.io/events/afrorun-lagos,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR302,K011,from (listing),ticket,10500,1,N,current,https://getbookt.io/events/vibes-assembly-2832,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR303,K012,from (listing),ticket,10950,1,N,current,https://getbookt.io/events/sweatitout-xxxxx,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR304,K013,from (listing),ticket,110000,1,N,current,https://getbookt.io/events/girls-trip-brunch-besties-lagos,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR305,K015,from (listing),ticket,20000,1,N,current,https://getbookt.io/events/mini-rave-holiday-edition,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR306,K016,from (listing),ticket,5000,1,N,current,https://getbookt.io/events/dark-mask-rave,2026-12-12,Claude,lowest price shown on Book't listing,,,
+TR307,M001,from (listing),ticket,10000,1,N,current,https://myaccessplug.com/events/the-vibe-of-the-year,2026-12-12,Claude,lowest price shown on MyAccessPlug listing,,,
+TR308,H029,from (listing),ticket,5000,1,N,current,https://myaccessplug.com/events/omo-better-concert-8,2026-12-12,Claude,lowest price shown on MyAccessPlug listing,,,
+TR309,M004,from (listing),ticket,5000,1,N,current,https://myaccessplug.com/events/rubies-fest-2026,2026-12-12,Claude,lowest price shown on MyAccessPlug listing,,,
+TR310,M005,from (listing),ticket,70000,1,N,current,https://myaccessplug.com/events/samuel-banks-all-white-party,2026-12-12,Claude,lowest price shown on MyAccessPlug listing,,,
+TR311,M006,from (listing),ticket,15000,1,N,current,https://myaccessplug.com/events/district-69-the-lagos-circuit-2-bad-santa,2026-12-12,Claude,lowest price shown on MyAccessPlug listing,,,
+TR312,M007,from (listing),ticket,3000,1,N,current,https://myaccessplug.com/events/ipaja-ayobo-dec-31st-countdown-party,2026-12-12,Claude,lowest price shown on MyAccessPlug listing,,,
+TR313,P140,EARLY BIRD,ticket,10000,1,N,current,https://popouttickets.com/events/20s,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR314,P140,Regular,ticket,15000,1,N,current,https://popouttickets.com/events/20s,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR315,P140,VIP,ticket,25000,1,N,current,https://popouttickets.com/events/20s,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR316,P140,VVIP + TABLE FOR 5,table,300000,group,N,current,https://popouttickets.com/events/20s,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR317,P140,VVIP + BACKSTAGE + TABLE FOR 8,table,500000,group,N,current,https://popouttickets.com/events/20s,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR318,P098,7underground Cypher Pop-up,ticket,0,1,Y,current,https://popouttickets.com/events/7underground,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR319,P098,The 7underground Experience,ticket,15000,1,N,current,https://popouttickets.com/events/7underground,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR320,P098,7underground Double,group pass,20000,2,N,current,https://popouttickets.com/events/7underground,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR321,P098,7underground VIP(Table for 6),table,250000,6,N,current,https://popouttickets.com/events/7underground,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR322,P098,7underground VIP(Table for 10),table,500000,10,N,current,https://popouttickets.com/events/7underground,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR323,P143,Early bird (only batch),ticket,8000,1,Y,current,https://popouttickets.com/events/atpdettydecember,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR324,P143,Regular (I),ticket,10000,1,N,current,https://popouttickets.com/events/atpdettydecember,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR325,P143,VIP,ticket,25000,1,N,current,https://popouttickets.com/events/atpdettydecember,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR326,P143,Backstage Access,ticket,35000,1,N,current,https://popouttickets.com/events/atpdettydecember,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR327,P097,LAST PROMO!!!,ticket,5000,1,N,current,https://popouttickets.com/events/Aurafestivalparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR328,P097,REGULAR,ticket,7500,1,N,current,https://popouttickets.com/events/Aurafestivalparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR329,P097,VIP,ticket,25000,1,N,current,https://popouttickets.com/events/Aurafestivalparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR330,P097,birthday free ticket,ticket,0,1,Y,current,https://popouttickets.com/events/Aurafestivalparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR331,P064,General admission,ticket,10000,1,N,current,https://popouttickets.com/events/Awasefeast,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR332,P090,BALL ARCHIVE REGULAR,ticket,6000,1,N,current,https://popouttickets.com/events/BALLARCHIVE,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR333,P090,BALL ARCHIVE VIP,ticket,9000,1,N,current,https://popouttickets.com/events/BALLARCHIVE,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR334,P090,VVIP,ticket,20000,1,N,current,https://popouttickets.com/events/BALLARCHIVE,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR335,P002,Members only.,ticket,15000,1,N,current,https://popouttickets.com/events/BLUEMOON,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR336,P048,Burti ball 26,ticket,3000,1,N,current,https://popouttickets.com/events/Burti,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR337,P037,Regular,ticket,10000,1,N,current,https://popouttickets.com/events/Chillzandvibezoutsideparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR338,P129,Early bird,ticket,8000,1,N,current,https://popouttickets.com/events/Clashofthedjs,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR339,P129,Regular,ticket,10000,1,N,current,https://popouttickets.com/events/Clashofthedjs,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR340,P129,VIP,ticket,100000,1,N,current,https://popouttickets.com/events/Clashofthedjs,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR341,P018,LAPO CORPER,ticket,10000,1,N,current,https://popouttickets.com/events/corperblockparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR342,P018,NEPO CORPER,ticket,30000,1,N,current,https://popouttickets.com/events/corperblockparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR343,P018,GROUP OF 5,group pass,50000,5,N,current,https://popouttickets.com/events/corperblockparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR344,P018,GROUP OF 10,group pass,90000,10,N,current,https://popouttickets.com/events/corperblockparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR345,P078,DARKROOM26POPOUTTICKETPULLUPPARTY,ticket,3000,1,N,current,https://popouttickets.com/events/DARKROOM26POPOUTTICKETPULLUPPARTY1,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR346,P078,DARKROOM26PPARTY,ticket,0,1,Y,current,https://popouttickets.com/events/DARKROOM26POPOUTTICKETPULLUPPARTY1,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR347,P122,DIL EARLY BIRD,ticket,11000,1,N,current,https://popouttickets.com/events/Decemberinlagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR348,P122,DIL VIP,ticket,40000,1,N,current,https://popouttickets.com/events/Decemberinlagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR349,P040,DECEMBIZZY Tix,ticket,5000,1,N,current,https://popouttickets.com/events/Decembizzy,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR350,P035,BREEZY 1A,ticket,10000,1,N,current,https://popouttickets.com/events/DECEMBREEZY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR351,P035,BREEZY 3C,group pass,24000,3,N,current,https://popouttickets.com/events/DECEMBREEZY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR352,P035,BREEZY 5E,group pass,37500,5,N,current,https://popouttickets.com/events/DECEMBREEZY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR353,P035,BREEZYNX,ticket,6000,1,N,current,https://popouttickets.com/events/DECEMBREEZY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR354,P030,Early birds,ticket,5000,1,N,current,https://popouttickets.com/events/Detty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR355,P030,Regular,ticket,8000,1,N,current,https://popouttickets.com/events/Detty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR356,P030,VIP,ticket,10000,1,N,current,https://popouttickets.com/events/Detty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR357,P111,D’Fourbidden party (Regular),ticket,20000,1,N,current,https://popouttickets.com/events/Dfourbidden,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR358,P111,D’Fourbidden party (Table for 5),table,150000,5,N,current,https://popouttickets.com/events/Dfourbidden,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR359,P062,Regular,ticket,5000,1,N,current,https://popouttickets.com/events/discoverycrew15yearanniversary,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR360,P069,BOYS,ticket,5000,1,N,current,https://popouttickets.com/events/districtx,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR361,P069,GIRLS,ticket,3000,1,N,current,https://popouttickets.com/events/districtx,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR362,P069,V.I.P seat,ticket,10000,1,N,current,https://popouttickets.com/events/districtx,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR363,P059,Early bird female,ticket,5000,1,N,current,https://popouttickets.com/events/EchoesofEko,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR364,P059,Early bird male,ticket,7000,1,Y,current,https://popouttickets.com/events/EchoesofEko,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR365,P059,General access,ticket,10000,1,N,current,https://popouttickets.com/events/EchoesofEko,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR366,P059,VIP/CABANA SEATS,table,20000,group,N,current,https://popouttickets.com/events/EchoesofEko,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR367,P059,Reg group of 3,group pass,25000,3,N,current,https://popouttickets.com/events/EchoesofEko,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR368,P059,Reg group of 5,group pass,40000,5,N,current,https://popouttickets.com/events/EchoesofEko,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR369,P017,General Admission (Early bird),ticket,5500,1,N,current,https://popouttickets.com/events/ekowavehp,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR370,P032,EMERGENCY PASS,ticket,0,1,N,current,https://popouttickets.com/events/Emergency,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR371,P032,VIP TICKETS,ticket,20000,1,N,current,https://popouttickets.com/events/Emergency,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR372,P126,STANDARD TICKETS(Individual),ticket,35000,1,N,current,https://popouttickets.com/events/EOY-DAYCATION,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR373,P126,STANDARD TICKETS(COUPLE),group pass,65000,2,N,current,https://popouttickets.com/events/EOY-DAYCATION,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR374,P126,STANDARD GROUP TICKET,group pass,160000,group,N,current,https://popouttickets.com/events/EOY-DAYCATION,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR375,P126,PREMIUM (INDIVIDUAL),ticket,90000,1,N,current,https://popouttickets.com/events/EOY-DAYCATION,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR376,P126,PREMIUM (COUPLE),group pass,150000,2,N,current,https://popouttickets.com/events/EOY-DAYCATION,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR377,P126,PREMIUM (GROUP),group pass,430000,group,N,current,https://popouttickets.com/events/EOY-DAYCATION,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR378,P075,Standard Faaji Pass,ticket,5000,1,N,current,https://popouttickets.com/events/FAAJI2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR379,P075,Standard Group Pass,group pass,20000,3,N,current,https://popouttickets.com/events/FAAJI2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR380,P075,Faaji Duo,group pass,20000,2,N,current,https://popouttickets.com/events/FAAJI2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR381,P075,Kia Kia Pass (Faaji Duo),group pass,25000,2,N,current,https://popouttickets.com/events/FAAJI2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR382,P075,Faaji Duo VIP,group pass,50000,2,N,current,https://popouttickets.com/events/FAAJI2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR383,P127,General Access,ticket,7500,1,N,current,https://popouttickets.com/events/flygerianclubhousebeachhouseedition,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR384,P011,Fresher’s Rave Night,ticket,2000,1,N,current,https://popouttickets.com/events/freshers-party-2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR385,P068,General access fee,ticket,5000,1,N,current,https://popouttickets.com/events/FUNKY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR386,P068,Boat cruise after party,ticket,25000,1,N,current,https://popouttickets.com/events/FUNKY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR387,P142,FVP: OUTSIDERS EARLY ACCESS,ticket,8000,1,N,current,https://popouttickets.com/events/fvpnolimitparty0_,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR388,P142,FVP: NO LIMIT PARTY REGULAR,ticket,12000,1,N,current,https://popouttickets.com/events/fvpnolimitparty0_,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR389,P142,FVP: NO LIMIT PARTY VIP,ticket,20000,1,N,current,https://popouttickets.com/events/fvpnolimitparty0_,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR390,P142,FVP: LIFE OF THE PARTY( ROOM ACCESS ),ticket,50000,1,N,current,https://popouttickets.com/events/fvpnolimitparty0_,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR391,P138,Early Bird/1st wave,ticket,10000,1,N,current,https://popouttickets.com/events/GbadunLagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR392,P138,Reg at the Gate,ticket,15000,1,N,current,https://popouttickets.com/events/GbadunLagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR393,P138,Silva,group pass,300000,4,N,current,https://popouttickets.com/events/GbadunLagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR394,P138,Diamond,group pass,500000,6,N,current,https://popouttickets.com/events/GbadunLagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR395,P138,ROYAL HIGHNESS,group pass,1000000,8,N,current,https://popouttickets.com/events/GbadunLagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR396,P134,Regular 5k,ticket,5000,1,N,current,https://popouttickets.com/events/Gowild001-,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR397,P041,Early bird,ticket,4000,1,N,current,https://popouttickets.com/events/Holidayheat2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR398,P041,Regular,ticket,6000,1,N,current,https://popouttickets.com/events/Holidayheat2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR399,P041,VIP,ticket,10000,1,N,current,https://popouttickets.com/events/Holidayheat2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR400,P038,Member access,ticket,0,1,Y,current,https://popouttickets.com/events/Hqboysofftheclock,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR401,P058,Solo Vibe (Single Admission),ticket,25000,1,N,current,https://popouttickets.com/events/Islandhouseparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR402,P058,Duo / Couple’s Pass (Admits 2),group pass,43000,2,N,current,https://popouttickets.com/events/Islandhouseparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR403,P058,Baddies Squad Pass (3 Ladies),group pass,50000,3,N,current,https://popouttickets.com/events/Islandhouseparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR404,P058,VIP PASS,ticket,38000,1,N,current,https://popouttickets.com/events/Islandhouseparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR405,P058,TRIO PASS,group pass,60000,3,N,current,https://popouttickets.com/events/Islandhouseparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR406,P128,Jersey Party,ticket,5000,1,N,current,https://popouttickets.com/events/Jerseyparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR407,P023,REGULAR,ticket,4000,1,N,current,https://popouttickets.com/events/JINGLERAVE,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR408,P023,GROUP OF 5,group pass,17500,5,N,current,https://popouttickets.com/events/JINGLERAVE,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR409,P101,1 Meal Permit,ticket,3000,1,N,current,https://popouttickets.com/events/joes-world-food-fest-3,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR410,P101,2 Meal Permit,ticket,5000,1,N,current,https://popouttickets.com/events/joes-world-food-fest-3,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR411,P101,Sip and Decorate,ticket,10000,1,N,current,https://popouttickets.com/events/joes-world-food-fest-3,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR412,P022,Ladies,ticket,10000,1,N,current,https://popouttickets.com/events/Kaki,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR413,P022,Guys,ticket,10000,1,N,current,https://popouttickets.com/events/Kaki,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR414,P022,Early bird,ticket,8000,1,N,current,https://popouttickets.com/events/Kaki,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR415,P013,Early bird,ticket,5500,1,N,current,https://popouttickets.com/events/kenzoandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR416,P013,Regular,ticket,10000,1,N,current,https://popouttickets.com/events/kenzoandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR417,P013,VIP,ticket,30000,1,N,current,https://popouttickets.com/events/kenzoandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR418,P013,Group of 4,group pass,30000,4,N,current,https://popouttickets.com/events/kenzoandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR419,P150,Regular,ticket,7000,1,N,current,https://popouttickets.com/events/Kickofffest,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR420,P150,VIP,ticket,20000,1,N,current,https://popouttickets.com/events/Kickofffest,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR421,P150,Group of 5,group pass,32000,5,N,current,https://popouttickets.com/events/Kickofffest,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR422,P150,Group of 7,group pass,45000,7,N,current,https://popouttickets.com/events/Kickofffest,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR423,P107,FIESTA REGULAR,ticket,7500,1,N,current,https://popouttickets.com/events/LAGOSFIESTAA,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR424,P107,FIESTA VIP,ticket,10000,1,N,current,https://popouttickets.com/events/LAGOSFIESTAA,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR425,P107,FIESTA PRIVATE ROOMS,ticket,50000,1,N,current,https://popouttickets.com/events/LAGOSFIESTAA,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR426,P054,Early birds.( regular).,ticket,7000,1,N,current,https://popouttickets.com/events/Lagosoutside,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR427,P054,Early birds.( VIP).,ticket,15000,1,N,current,https://popouttickets.com/events/Lagosoutside,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR428,P130,THE LAKOWE EDITION,ticket,35000,1,N,current,https://popouttickets.com/events/Lakowelakes,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR429,P121,Male,ticket,7000,1,N,current,https://popouttickets.com/events/LASOLAS_Sugardaddyoflagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR430,P121,Female,ticket,5000,1,N,current,https://popouttickets.com/events/LASOLAS_Sugardaddyoflagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR431,P121,Vip,ticket,30000,1,N,current,https://popouttickets.com/events/LASOLAS_Sugardaddyoflagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR432,P121,VVip table of 5,table,300000,5,N,current,https://popouttickets.com/events/LASOLAS_Sugardaddyoflagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR433,P121,VVIP TABLE FOR 5,table,500000,5,N,current,https://popouttickets.com/events/LASOLAS_Sugardaddyoflagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR434,P001,Regular,ticket,6000,1,N,current,https://popouttickets.com/events/lostinlag,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR435,P001,VIP,ticket,10000,1,N,current,https://popouttickets.com/events/lostinlag,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR436,P139,Mmu g tix,ticket,10000,1,N,current,https://popouttickets.com/events/Mmu,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR437,P139,Room ticket,ticket,25000,1,N,current,https://popouttickets.com/events/Mmu,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR438,P009,Alien wave,ticket,4444,1,Y,current,https://popouttickets.com/events/monochromeandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR439,P009,Solo Alien,ticket,10444,1,Y,current,https://popouttickets.com/events/monochromeandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR440,P009,Solo Alien wave 3,ticket,14444,1,N,current,https://popouttickets.com/events/monochromeandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR441,P009,Alien Squad,group pass,44444,4,N,current,https://popouttickets.com/events/monochromeandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR442,P009,UFO VIP TICKETS,ticket,55444,1,N,current,https://popouttickets.com/events/monochromeandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR443,P009,Slimeski table,table,500444,group,N,current,https://popouttickets.com/events/monochromeandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR444,P009,Supa Sehski Table,table,1000444,group,N,current,https://popouttickets.com/events/monochromeandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR445,P009,Big Alien table,table,1500444,group,N,current,https://popouttickets.com/events/monochromeandfriends,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR446,P147,GIRLS TICKET,ticket,3000,1,N,current,https://popouttickets.com/events/Newyearrave1st,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR447,P053,Earlybird,ticket,5000,1,N,current,https://popouttickets.com/events/Norules,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR448,P096,Regular,ticket,6500,1,N,current,https://popouttickets.com/events/Offset2,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR449,P096,Early bird vip,ticket,20000,1,N,current,https://popouttickets.com/events/Offset2,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR450,P096,Private room,ticket,55000,1,N,current,https://popouttickets.com/events/Offset2,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR451,P137,Female,ticket,5000,1,N,current,https://popouttickets.com/events/ollydayssilentraveparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR452,P137,Male,ticket,7000,1,N,current,https://popouttickets.com/events/ollydayssilentraveparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR453,P137,Swaguu,group pass,150000,3,N,current,https://popouttickets.com/events/ollydayssilentraveparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR454,P137,Inner circle,group pass,250000,5,N,current,https://popouttickets.com/events/ollydayssilentraveparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR455,P137,Hustle 95 premium,group pass,500000,8,N,current,https://popouttickets.com/events/ollydayssilentraveparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR456,P095,Regular,ticket,5000,1,N,current,https://popouttickets.com/events/Outside_fest_Mainland_invation,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR457,P095,Vip,ticket,10000,1,N,current,https://popouttickets.com/events/Outside_fest_Mainland_invation,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR458,P095,VIP premium,ticket,250000,1,N,current,https://popouttickets.com/events/Outside_fest_Mainland_invation,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR459,P095,VIP luxury,ticket,500000,1,N,current,https://popouttickets.com/events/Outside_fest_Mainland_invation,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR460,P094,Early bird,ticket,6000,1,N,current,https://popouttickets.com/events/Outside26,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR461,P010,1st 100,ticket,0,1,Y,current,https://popouttickets.com/events/Partywiththebigtejuthetransit,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR462,P010,Regular,ticket,10000,1,N,current,https://popouttickets.com/events/Partywiththebigtejuthetransit,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR463,P010,VIP 300k table,table,300000,group,N,current,https://popouttickets.com/events/Partywiththebigtejuthetransit,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR464,P010,VIP 500k table,table,500000,group,N,current,https://popouttickets.com/events/Partywiththebigtejuthetransit,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR465,P010,VIP 1M table,table,1000000,group,N,current,https://popouttickets.com/events/Partywiththebigtejuthetransit,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR466,P019,DUNE 3 IN IMAX,ticket,13000,1,Y,current,https://popouttickets.com/events/pm2amxfilmhouse,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR467,P019,DUNE 3 IN IMAX WITH MEDIUM POPCORN AND A DRINK,ticket,20000,1,Y,current,https://popouttickets.com/events/pm2amxfilmhouse,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR468,P115,general admission,ticket,10000,1,N,current,https://popouttickets.com/events/Popupmarket26,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR469,P115,Vip lounge pass,ticket,30000,1,N,current,https://popouttickets.com/events/Popupmarket26,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR470,P115,Stage access,ticket,25000,1,N,current,https://popouttickets.com/events/Popupmarket26,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR471,P115,All access pass,ticket,45000,1,N,current,https://popouttickets.com/events/Popupmarket26,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR472,P115,Group ticket general admission,group pass,25000,3,N,current,https://popouttickets.com/events/Popupmarket26,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR473,P115,duo tickets,group pass,19000,2,N,current,https://popouttickets.com/events/Popupmarket26,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR474,P115,LLE,ticket,0,1,Y,current,https://popouttickets.com/events/Popupmarket26,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR475,P118,INDEPENDO TIX,ticket,3000,1,Y,current,https://popouttickets.com/events/POTW,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR476,P118,EARLY BIRDS(REGULAR),ticket,4500,1,Y,current,https://popouttickets.com/events/POTW,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR477,P118,V.I.P,ticket,10000,1,N,current,https://popouttickets.com/events/POTW,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR478,P071,RSVP,ticket,0,1,N,current,https://popouttickets.com/events/PurpleTapeLagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR479,P071,EARLY BIRD,ticket,7500,1,N,current,https://popouttickets.com/events/PurpleTapeLagos,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR480,P144,Early bird,ticket,5000,1,N,current,https://popouttickets.com/events/Roguenation,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR481,P050,Regular,ticket,25000,1,N,current,https://popouttickets.com/events/SCBP2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR482,P050,VIP,ticket,50000,1,N,current,https://popouttickets.com/events/SCBP2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR483,P050,Ladies Regular,ticket,15000,1,N,current,https://popouttickets.com/events/SCBP2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR484,P079,GENERAL ADMISSION - WAVE 2,ticket,19999,1,N,current,https://popouttickets.com/events/scottyolorinlive,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR485,P079,VIP (ALL ACCESS) - GLACIER PASS,ticket,49999,1,N,current,https://popouttickets.com/events/scottyolorinlive,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR486,P079,GLACIER TRIO - GENERAL ADMISSION X3,group pass,50000,3,N,current,https://popouttickets.com/events/scottyolorinlive,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR487,P015,regular,ticket,6500,1,N,current,https://popouttickets.com/events/sliceofdecember,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR488,P015,group of 4,group pass,18000,4,N,current,https://popouttickets.com/events/sliceofdecember,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR489,P015,cabana for 5,table,50000,5,N,current,https://popouttickets.com/events/sliceofdecember,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR490,P086,Regular tickets,ticket,7000,1,N,current,https://popouttickets.com/events/southsidetheparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR491,P086,Regular group of 2,group pass,12000,2,N,current,https://popouttickets.com/events/southsidetheparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR492,P086,Early birds VIP,ticket,20000,1,N,current,https://popouttickets.com/events/southsidetheparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR493,P088,Early Bird,ticket,5000,1,N,current,https://popouttickets.com/events/Sway,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR494,P088,Regular,ticket,8000,1,N,current,https://popouttickets.com/events/Sway,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR495,P088,VIP,ticket,15000,1,N,current,https://popouttickets.com/events/Sway,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR496,P045,Early bird,ticket,3500,1,N,current,https://popouttickets.com/events/swimmingpoolparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR497,P045,Vip,ticket,6000,1,N,current,https://popouttickets.com/events/swimmingpoolparty,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR498,P046,Early bird,ticket,4000,1,N,current,https://popouttickets.com/events/Thefunfairfiesta,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR499,P046,Regular,ticket,5000,1,N,current,https://popouttickets.com/events/Thefunfairfiesta,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR500,P089,TTC SOUTHWEST CORRIDOR V1.0,ticket,50000,1,N,current,https://popouttickets.com/events/thetransitclubv1_southwestcorridor,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR501,P116,Regular,ticket,32000,1,N,current,https://popouttickets.com/events/Tidalexperience2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR502,P116,VIP,ticket,65000,1,N,current,https://popouttickets.com/events/Tidalexperience2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR503,P116,VVIP,ticket,159000,1,N,current,https://popouttickets.com/events/Tidalexperience2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR504,P116,Table for 6,table,350000,6,N,current,https://popouttickets.com/events/Tidalexperience2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR505,P116,Table for 10,table,550000,10,N,current,https://popouttickets.com/events/Tidalexperience2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR506,P012,EARLY BIRDS,ticket,3500,1,N,current,https://popouttickets.com/events/TPAFTERPARTY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR507,P012,REGULAR,ticket,5000,1,N,current,https://popouttickets.com/events/TPAFTERPARTY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR508,P012,VIP,ticket,10000,1,N,current,https://popouttickets.com/events/TPAFTERPARTY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR509,P077,Regular,ticket,2000,1,N,current,https://popouttickets.com/events/traphousee,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR510,P123,EARLY BIRD,ticket,5000,1,Y,current,https://popouttickets.com/events/TTPANDFRIENDS,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR511,P123,GENERAL ADMISSION,ticket,8000,1,N,current,https://popouttickets.com/events/TTPANDFRIENDS,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR512,P123,INNER CIRCLE,group pass,80000,4,N,current,https://popouttickets.com/events/TTPANDFRIENDS,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR513,P123,CINCO SQUAD,group pass,160000,5,N,current,https://popouttickets.com/events/TTPANDFRIENDS,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR514,P123,AURA SYNDICATE,group pass,300000,8,N,current,https://popouttickets.com/events/TTPANDFRIENDS,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR515,P125,Early bird,ticket,8000,1,N,current,https://popouttickets.com/events/Ultimate-shore-experience,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR516,P125,Regular,ticket,10000,1,N,current,https://popouttickets.com/events/Ultimate-shore-experience,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR517,P125,Table for 5,table,100000,5,N,current,https://popouttickets.com/events/Ultimate-shore-experience,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR518,P125,Vvip premium ticket,group pass,200000,8,N,current,https://popouttickets.com/events/Ultimate-shore-experience,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR519,P125,VIP ticket,ticket,20000,1,N,current,https://popouttickets.com/events/Ultimate-shore-experience,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR520,P103,Early bird,ticket,5500,1,N,current,https://popouttickets.com/events/vibe_district,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR521,P087,Early birds,ticket,5000,1,N,current,https://popouttickets.com/events/vibe-house-2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR522,P087,Early Bird VIP,ticket,10000,1,N,current,https://popouttickets.com/events/vibe-house-2026,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR523,P076,Early birds,ticket,4000,1,N,current,https://popouttickets.com/events/Vibes,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR524,P076,Regular,ticket,5000,1,N,current,https://popouttickets.com/events/Vibes,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR525,P076,VIP,ticket,10000,1,N,current,https://popouttickets.com/events/Vibes,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR526,P124,Early bird,ticket,7000,1,N,current,https://popouttickets.com/events/WHITEPARTY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR527,P124,Regular,ticket,10000,1,N,current,https://popouttickets.com/events/WHITEPARTY,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR528,P091,EARLY-BIRD,ticket,6000,1,Y,current,https://popouttickets.com/events/wintrix-oblee_edition,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR529,P091,VIP,ticket,25000,1,N,current,https://popouttickets.com/events/wintrix-oblee_edition,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR530,P091,Wintrix Regular,ticket,9000,1,N,current,https://popouttickets.com/events/wintrix-oblee_edition,2026-12-12,Claude,ticket panel on event page (raw_popout_prices.txt),,,
+TR531,H023,Regular,ticket,40000,1,N,current,https://event.vayralconnect.com/events/iconiqfestfola,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR532,H023,Artist pit,ticket,50000,1,Y,current,https://event.vayralconnect.com/events/iconiqfestfola,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR533,H023,VIP,ticket,90000,1,N,current,https://event.vayralconnect.com/events/iconiqfestfola,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR534,H023,Silver table,table,2000000,group,N,current,https://event.vayralconnect.com/events/iconiqfestfola,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR535,H023,Platinum table,table,4000000,group,N,current,https://event.vayralconnect.com/events/iconiqfestfola,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR536,H034,Regular,ticket,35000,1,N,current,https://event.vayralconnect.com/events/iconiqfestoxlade,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR537,H034,Artist pit,ticket,50000,1,N,current,https://event.vayralconnect.com/events/iconiqfestoxlade,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR538,H034,VIP,ticket,80000,1,N,current,https://event.vayralconnect.com/events/iconiqfestoxlade,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR539,H034,Silver table,table,2000000,group,N,current,https://event.vayralconnect.com/events/iconiqfestoxlade,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR540,H034,Platinum table,table,4000000,group,N,current,https://event.vayralconnect.com/events/iconiqfestoxlade,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR541,H037,Regular,ticket,35000,1,N,current,https://event.vayralconnect.com/events/iconiq-fest-ruger,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR542,H037,Artist pit,ticket,50000,1,N,current,https://event.vayralconnect.com/events/iconiq-fest-ruger,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR543,H037,VIP,ticket,80000,1,N,current,https://event.vayralconnect.com/events/iconiq-fest-ruger,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR544,H037,Silver table,table,2000000,group,N,current,https://event.vayralconnect.com/events/iconiq-fest-ruger,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR545,H037,Platinum table,table,4000000,group,N,current,https://event.vayralconnect.com/events/iconiq-fest-ruger,2026-12-12,Claude,ticket page; ICONIQ FEST site links here (Vayral Events),,,
+TR546,H039,General Access,ticket,0,1,Y,current,https://event.vayralconnect.com/events/mr-p-thank-you-concert,2026-12-12,Claude,ticket page; free general access shown as sold out,,,
+TR547,H039,VIP,ticket,50000,1,N,current,https://event.vayralconnect.com/events/mr-p-thank-you-concert,2026-12-12,Claude,ticket page; free general access shown as sold out,,,
+TR548,H039,Silver Table,table,2000000,group,N,current,https://event.vayralconnect.com/events/mr-p-thank-you-concert,2026-12-12,Claude,ticket page; free general access shown as sold out,,,
+TR549,H039,Platinum Table,table,4000000,group,N,current,https://event.vayralconnect.com/events/mr-p-thank-you-concert,2026-12-12,Claude,ticket page; free general access shown as sold out,,,
+TR550,H055,Rockstar - Wave 1,ticket,15000,1,Y,current,https://mainlandblockparty.com/event/swaguu-live/,2026-12-12,Claude,"ticket page; official page (Mainland Block Party); later Legend waves and sections from ₦1,000,000 not listed here",,,
+TR551,H055,Rockstar - Wave 2,ticket,19500,1,Y,current,https://mainlandblockparty.com/event/swaguu-live/,2026-12-12,Claude,"ticket page; official page (Mainland Block Party); later Legend waves and sections from ₦1,000,000 not listed here",,,
+TR552,H055,Rockstar - Wave 3,ticket,22500,1,Y,current,https://mainlandblockparty.com/event/swaguu-live/,2026-12-12,Claude,"ticket page; official page (Mainland Block Party); later Legend waves and sections from ₦1,000,000 not listed here",,,
+TR553,H055,Rockstar - Wave 4,ticket,27500,1,N,current,https://mainlandblockparty.com/event/swaguu-live/,2026-12-12,Claude,"ticket page; official page (Mainland Block Party); later Legend waves and sections from ₦1,000,000 not listed here",,,
+TR554,H055,Legend - Wave 4,ticket,120000,1,N,current,https://mainlandblockparty.com/event/swaguu-live/,2026-12-12,Claude,"ticket page; official page (Mainland Block Party); later Legend waves and sections from ₦1,000,000 not listed here",,,
+TR555,H050,First wave,ticket,10000,1,Y,current,https://mainlandblockparty.com/event/island-blockparty-the-bonfire-experience/,2026-12-12,Claude,"ticket page; Lagos date, 26 Dec; linked from outlawville.world",,,
+TR556,H050,Rockstar - Wave 1,ticket,18500,1,Y,current,https://mainlandblockparty.com/event/island-blockparty-the-bonfire-experience/,2026-12-12,Claude,"ticket page; Lagos date, 26 Dec; linked from outlawville.world",,,
+TR557,H050,Rockstar - Wave 2,ticket,22500,1,N,current,https://mainlandblockparty.com/event/island-blockparty-the-bonfire-experience/,2026-12-12,Claude,"ticket page; Lagos date, 26 Dec; linked from outlawville.world",,,
+TR558,H050,Legend - Wave 3,ticket,85000,1,N,current,https://mainlandblockparty.com/event/island-blockparty-the-bonfire-experience/,2026-12-12,Claude,"ticket page; Lagos date, 26 Dec; linked from outlawville.world",,,
+TR559,H040,Early Bird - Regular,ticket,35000,1,Y,current,https://www.eventporte.com/event/tickets/AfroJazzFest,2026-12-12,Claude,ticket page; linked from afrojazzfest.org,,,
+TR560,H040,Regular (Black Friday deal),ticket,35000,1,Y,current,https://www.eventporte.com/event/tickets/AfroJazzFest,2026-12-12,Claude,ticket page; linked from afrojazzfest.org,,,
+TR561,H040,Regular (Release 1),ticket,40000,1,N,current,https://www.eventporte.com/event/tickets/AfroJazzFest,2026-12-12,Claude,ticket page; linked from afrojazzfest.org,,,
+TR562,H040,VIP (Release 3),ticket,95000,1,N,current,https://www.eventporte.com/event/tickets/AfroJazzFest,2026-12-12,Claude,ticket page; linked from afrojazzfest.org,,,
+TR563,H040,Group of 5 - Regular,group pass,175000,5,N,current,https://www.eventporte.com/event/tickets/AfroJazzFest,2026-12-12,Claude,ticket page; linked from afrojazzfest.org,,,
+TR564,H040,VVIP,ticket,250000,1,N,current,https://www.eventporte.com/event/tickets/AfroJazzFest,2026-12-12,Claude,ticket page; linked from afrojazzfest.org,,,
+TR565,H049,Big Fish Family (balcony),ticket,50000,1,Y,current,https://www.jetronticket.com/ag-2026,2026-12-12,Claude,ticket page; 26 Dec night; seat map view,,,
+TR566,H049,High Society (elevated),ticket,75000,1,Y,current,https://www.jetronticket.com/ag-2026,2026-12-12,Claude,ticket page; 26 Dec night; seat map view,,,
+TR567,H049,Many People (floor wing),ticket,100000,1,Y,current,https://www.jetronticket.com/ag-2026,2026-12-12,Claude,ticket page; 26 Dec night; seat map view,,,
+TR568,H049,Front-row wing,ticket,150000,1,Y,current,https://www.jetronticket.com/ag-2026,2026-12-12,Claude,ticket page; 26 Dec night; seat map view,,,
+TR569,H049,"Tier at ₦350,000",ticket,350000,1,Y,current,https://www.jetronticket.com/ag-2026,2026-12-12,Claude,ticket page; 26 Dec night; seat map view,,,
+TR570,H049,"Tier at ₦500,000",ticket,500000,1,Y,current,https://www.jetronticket.com/ag-2026,2026-12-12,Claude,ticket page; 26 Dec night; seat map view,,,
+TR571,H049,Ogaranya (VIP),ticket,1000000,1,N,current,https://www.jetronticket.com/ag-2026,2026-12-12,Claude,ticket page; 26 Dec night; seat map view,,,
+TR572,H010,General Access,ticket,100000,1,N,reported,https://ourjolly.com/events/olamide-ybnl-the-reunion-2026,2026-12-12,Claude,reported; OurJolly event guide; official seller futurefest.live is an app page that shows no readable prices,,,
+TR573,H057,from (listing),ticket,27920,1,N,current,https://www.eventbrite.com/e/diaspora-fest-30-featuring-shoday-performing-live-tickets-2004029327666,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 50.00; converted from USD 20.0 at FX001",20.0,USD,FX001
+TR574,H015,18+ (Day 1),ticket,13350,1,N,current,https://www.jetronticket.com/streetsouk-2026,2026-12-12,Claude,"ticket page; 19 Dec; Day 2 tickets ₦16,000",,,
+TR575,H016,18+ (Day 1),ticket,13350,1,N,current,https://www.jetronticket.com/streetsouk-2026,2026-12-12,Claude,"ticket page; 19 Dec; Day 2 tickets ₦16,000",,,
+TR576,H014,Friends of Èkó [Day 1],ticket,12940,1,Y,current,https://www.jetronticket.com/dance-eko-2026,2026-12-12,Claude,ticket page; 19 Dec,,,
+TR577,H014,General Access [Day 1],ticket,22035,1,N,current,https://www.jetronticket.com/dance-eko-2026,2026-12-12,Claude,ticket page; 19 Dec,,,
+TR578,H014,Couple [Day 1],group pass,38620,2,N,current,https://www.jetronticket.com/dance-eko-2026,2026-12-12,Claude,ticket page; 19 Dec,,,
+TR579,H014,Stage Access [Day 1],ticket,107635,1,N,current,https://www.jetronticket.com/dance-eko-2026,2026-12-12,Claude,ticket page; 19 Dec,,,
+TR580,H054,Regular Standard,ticket,94600,1,N,current,https://www.jetronticket.com/drunchinthecity,2026-12-12,Claude,ticket page; 28 Dec,,,
+TR581,H054,VIP Early Bird,ticket,126100,1,N,current,https://www.jetronticket.com/drunchinthecity,2026-12-12,Claude,ticket page; 28 Dec,,,
+TR582,J003,Early Bird,ticket,5000,1,N,current,https://www.jetronticket.com/abesansoundwave02,2026-12-12,Claude,ticket page,,,
+TR583,J001,Regular,ticket,5000,1,N,current,https://www.jetronticket.com/jareyy-live-concert,2026-12-12,Claude,ticket page,,,
+TR584,J001,VIP,ticket,10000,1,N,current,https://www.jetronticket.com/jareyy-live-concert,2026-12-12,Claude,ticket page,,,
+TR585,J001,Stage Access,ticket,30000,1,N,current,https://www.jetronticket.com/jareyy-live-concert,2026-12-12,Claude,ticket page,,,
+TR586,J001,Gold Table,table,200000,5,N,current,https://www.jetronticket.com/jareyy-live-concert,2026-12-12,Claude,ticket page,,,
+TR587,J001,Platinum Table,table,300000,10,N,current,https://www.jetronticket.com/jareyy-live-concert,2026-12-12,Claude,ticket page,,,
+TR588,J002,RSVP (free),ticket,0,1,N,current,https://www.jetronticket.com/redrooom,2026-12-12,Claude,"ticket page; RSVP form, no ticket price",,,
+TR589,E019,from (listing),ticket,72592,1,N,current,https://www.eventbrite.com/e/9jacruise-christmas-newyear-boat-cruise-2026-tickets-2005777125376,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 550.00; may include booking fee; converted from USD 52.0 at FX001",52.0,USD,FX001
+TR590,E020,from (listing),ticket,62820,1,N,current,https://www.eventbrite.com/e/all-white-boat-cruise-tickets-2006128453207,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 45.00; may include booking fee; converted from USD 45.0 at FX001",45.0,USD,FX001
+TR591,E004,from (listing),ticket,48604,1,N,current,https://www.eventbrite.nl/e/art-meets-fashion-lagos-tickets-726106182137,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 520.99; may include booking fee; converted from EUR 32.19 at FX003",32.19,EUR,FX003
+TR592,E022,from (listing),ticket,436792,1,N,current,https://www.eventbrite.co.uk/e/asili-clarity-of-self-detty-wellness-tickets-2003510505856,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 312.89; may include booking fee; converted from USD 312.89 at FX001",312.89,USD,FX001
+TR593,E025,from (listing),ticket,87250,1,N,current,https://www.eventbrite.com/e/bead-bag-making-the-civic-at-alali-studio-victoria-island-tickets-2003534186686,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 125.00; may include booking fee; converted from USD 62.5 at FX001",62.5,USD,FX001
+TR594,E015,from (listing),ticket,47254,1,N,current,https://www.eventbrite.com/e/boat-cruise-2026-tickets-2003603672520,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 33.85; may include booking fee; converted from USD 33.85 at FX001",33.85,USD,FX001
+TR595,E009,from (listing),ticket,48860,1,N,current,https://www.eventbrite.com/e/couples-hand-casting-session-tickets-1261330335989,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 120.00; may include booking fee; converted from USD 35.0 at FX001",35.0,USD,FX001
+TR596,E027,from (listing),ticket,32359,1,N,current,https://www.eventbrite.com/e/creme-de-la-creme-tickets-2005468197364,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 23.18; may include booking fee; converted from USD 23.18 at FX001",23.18,USD,FX001
+TR597,E018,from (listing),ticket,75565,1,N,current,https://www.eventbrite.com/e/fabric-painting-class-with-cz-tickets-2001406002229,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 54.13; may include booking fee; converted from USD 54.13 at FX001",54.13,USD,FX001
+TR598,E026,from (listing),ticket,17938,1,N,current,https://www.eventbrite.com/e/friday-fusion-tickets-2005297865898,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 22.38; may include booking fee; converted from GBP 9.92 at FX002",9.92,GBP,FX002
+TR599,E024,from (listing),ticket,99236,1,N,current,https://www.eventbrite.com/e/invasion-lagos-tickets-2005182630225,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 5417.71; may include booking fee; converted from GBP 54.88 at FX002",54.88,GBP,FX002
+TR600,E007,from (listing),ticket,20885,1,N,current,https://www.eventbrite.co.uk/e/lagos-2026-worldtour-tickets-2003629732466,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 542.41; may include booking fee; converted from GBP 11.55 at FX002",11.55,GBP,FX002
+TR601,E016,from (listing),ticket,224518,1,N,current,https://www.eventbrite.com/e/lagos-full-day-detty-december-city-tour-with-boat-cruise-and-transfers-tickets-2004284120759,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 160.83; may include booking fee; converted from USD 160.83 at FX001",160.83,USD,FX001
+TR602,E032,from (listing),ticket,7790,1,N,current,https://www.eventbrite.com/e/mental-mend-end-of-year-hangout-2026-tickets-2005500360565,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 5.58; may include booking fee; converted from USD 5.58 at FX001",5.58,USD,FX001
+TR603,E021,from (listing),ticket,109018,1,N,current,https://www.eventbrite.com/e/nigerianmetro-christmas-eve-all-white-boat-cruise-2026-tickets-2005498842023,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 60.29; may include booking fee; converted from GBP 60.29 at FX002",60.29,GBP,FX002
+TR604,E031,from (listing),ticket,17464,1,N,current,https://www.eventbrite.com/e/nyc-to-lagos-detty-december-tickets-2005822939407,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 23.18; may include booking fee; converted from USD 12.51 at FX001",12.51,USD,FX001
+TR605,E034,from (listing),ticket,47254,1,N,current,https://www.eventbrite.com/e/pottery-at-alali-studio-victoria-island-tickets-2005589262473,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 33.85; may include booking fee; converted from USD 33.85 at FX001",33.85,USD,FX001
+TR606,E006,from (listing),ticket,69800,1,N,current,https://www.eventbrite.com/e/selfie-sunday-at-alali-vi-things-to-do-in-lagos-every-sunday-tickets-1989727474438,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 161.90; may include booking fee; converted from USD 50.0 at FX001",50.0,USD,FX001
+TR607,E014,from (listing),ticket,56203,1,N,current,https://www.eventbrite.com/e/the-diaspora-ball-tickets-2004005933694,2026-12-12,Claude,"ticket page; Eventbrite schema price, organiser currency; high 3867.98; may include booking fee; converted from USD 40.26 at FX001",40.26,USD,FX001

@@ -18,6 +18,7 @@ Events dated 15 December 2026 to 2 January 2027, in Lagos. Recorded on 8 Decembe
 - `data/insights_counts.csv`: every number in the analyst notes, and how each was derived.
 - `data/price_snapshots.csv`: DOT Tix ticket tiers at each check, for price tracking.
 - `data/venues_geo.csv`: coordinates for venues that had no map pin on their listing, with source.
+- `data/eventbrite_listings.csv`, `nairabox_listings.csv`, `popout_listings.csv`, `bookt_listings.csv`, `myaccessplug_listings.csv`, `jetron_listings.csv`: every in-window listing read on each platform on 12 December 2026, with the scope decision for each.
 - `data.js`: the app's data, generated from the CSVs.
 
 ## Sources
@@ -25,6 +26,8 @@ Events dated 15 December 2026 to 2 January 2027, in Lagos. Recorded on 8 Decembe
 - lists.ng, "Detty December 2026: every concert, date and venue", 5 December 2026
 - DOT Tix event pages (tix.dot360.co), checked 8 and 9 December 2026
 - Tix Africa discover listings for Nigeria (tix.africa), checked 8 December 2026, read page by page; map pins read from each event page on 8 and 9 December 2026
+- Eventbrite, Nairabox, Popout Tickets, Book't, MyAccessPlug and Jetron Ticket listings, read in a browser one page at a time on 12 December 2026
+- dirtydecember.info and dettydecfest.com, 11 December 2026
 - OpenStreetMap Nominatim for a few headline venue coordinates, 9 December 2026
 
 Every row carries its `listing_url` and `date_recorded`.
@@ -37,7 +40,7 @@ Left out: conferences, lectures and business launches, church services, sports t
 `event_type` and `area` are my own classification from each listing's name, venue and map pin.
 
 ## Limits
-- Eventbrite, Nairabox and promoters' own sites are not covered yet.
+- Jetron Ticket shows only a few cards of its Lagos list and Ariiya blocks automated browsers, so neither is fully covered. Events with no disclosed venue are left out. The count is a floor.
 - Listings for late December go up later, so counts for Christmas week will rise. A recount comes before Day 10.
 - "From" prices are the lowest price shown on a listing page, not every tier.
 

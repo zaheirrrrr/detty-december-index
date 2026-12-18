@@ -172,13 +172,17 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--ink2);fo
     <li>lists.ng, "Detty December 2026: every concert, date and venue", 5 December 2026</li>
     <li>DOT Tix event pages, recorded 8 and 9 December 2026</li>
     <li>Tix Africa listings for Nigeria in the window, recorded 8 December 2026, read one page at a time; map pins read from each event page on 8 and 9 December 2026</li>
+    <li>Ticketing platforms read in the browser one page at a time on 12 December 2026: Eventbrite (Lagos, 6 pages), Nairabox, Popout Tickets (18 pages, all Nigeria), Book't (Lagos page), MyAccessPlug and Jetron Ticket (visible cards only)</li>
+    <li>Guides and organiser pages, 11 December 2026: dirtydecember.info and dettydecfest.com</li>
     <li>Venue coordinates not on a listing: OpenStreetMap (Nominatim), 9 December 2026</li>
   </ul>
   <h2>How to read the map</h2>
   <p>Solid dots sit on the venue. Hollow dots are approximate: the listing gave only an area (such as "Ikeja" or "Lekki Phase 1") or a street. Events with no usable location stay in the list but not on the map.</p>
   <h2>Limits</h2>
   <ul>
-    <li>Eventbrite, Nairabox and promoters' own sites are not covered yet, so the count is a floor.</li>
+    <li>Jetron Ticket shows only a few cards of its Lagos list and Ariiya blocks automated browsers, so neither is fully covered. The count is a floor.</li>
+    <li>Events with no disclosed venue (common on Popout Tickets) are left out of the count until they can be placed in Lagos.</li>
+    <li>Prices on the map come from Tix Africa, DOT Tix, Nairabox, Book't and MyAccessPlug. Eventbrite shows prices in the viewer's currency and Popout shows none, so those events appear without a price.</li>
     <li>Late-December listings go up later. Christmas week and New Year's Eve counts will rise at the recount.</li>
     <li>Event type and area are my own classification from each listing's name, venue and map pin.</li>
     <li>"From" prices are the lowest price shown on the listing, not every tier, and exclude fees.</li>
@@ -208,7 +212,7 @@ document.getElementById('asof').textContent=DATA.asof;
 const series=new Set(E.map(e=>e.s));
 const perNight={},headNight={};
 NIGHTS.forEach(n=>{perNight[n]=new Set();headNight[n]=new Set();});
-E.forEach(e=>{if(perNight[e.d]){perNight[e.d].add(e.s);if(e.src!=='Tix Africa')headNight[e.d].add(e.s);}});
+E.forEach(e=>{if(perNight[e.d]){perNight[e.d].add(e.s);if(e.hl)headNight[e.d].add(e.s);}});
 document.getElementById('stats').innerHTML=[
   [C.C01,'events in 19 nights'],[C['N2026-12-19'],'on Saturday 19 December, the busiest night'],[C.C03,'in the weekend of 18 to 20 December'],[fmtN(+I['I4-Island-median'])+' vs '+fmtN(+I['I4-Mainland-median']),'median lowest price, Island vs Mainland']
 ].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
@@ -254,7 +258,7 @@ function render(){
     <h3><span class="tag" style="background:${TYPE_COL[e.ty]||'#777'}">${esc(e.ty)}</span>${esc(e.n)}</h3>
     <div class="meta">${st.all?esc(dayName(e.d))+' · ':''}${e.t?esc(e.t)+(e.te?'–'+esc(e.te):'')+' · ':''}${esc(e.v)} · ${esc(AREA_LABEL[e.a]||e.a)}</div>
     <div class="meta"><span class="price">${esc(priceText(e))}</span>${e.acts?' · '+esc(e.acts.replace(/;/g,',')):''}</div>
-    <div class="links"><a href="${esc(e.u)}" target="_blank" rel="noopener">${e.src==='Tix Africa'||e.src==='DOT Tix'?'Listing':'Source'}</a><button data-ics="${esc(e.id)}">Add to calendar</button></div>
+    <div class="links"><a href="${esc(e.u)}" target="_blank" rel="noopener">${e.hl&&e.src!=='DOT Tix'?'Source':'Listing'}</a><button data-ics="${esc(e.id)}">Add to calendar</button></div>
   </div>`).join(''):'<div class="empty">Nothing matches. Try another night, a higher budget or all areas.</div>';
   // map
   layer.clearLayers();
@@ -264,7 +268,7 @@ function render(){
     const e0=g[0],approx=g.every(e=>e.pr!=='venue');
     const col=TYPE_COL[e0.ty]||'#777';
     L.circleMarker([e0.lat,e0.lng],{radius:Math.min(6+3*Math.sqrt(g.length-1)*2,18),color:approx?'#444':'#fff',weight:approx?2:1.5,fillColor:approx?'#fff':col,fillOpacity:approx?0.85:0.9})
-     .bindPopup(`<h4>${esc(e0.v)}</h4>${approx?'<div class="small">Approximate location</div>':''}`+g.map(e=>`<div class="pop-ev"><b>${esc(e.n)}</b><br>${st.all?esc(dayName(e.d))+' · ':''}${e.t?esc(e.t)+' · ':''}${esc(priceText(e))}<br><a href="${esc(e.u)}" target="_blank" rel="noopener">${e.src==='Tix Africa'||e.src==='DOT Tix'?'Listing':'Source'}</a></div>`).join(''))
+     .bindPopup(`<h4>${esc(e0.v)}</h4>${approx?'<div class="small">Approximate location</div>':''}`+g.map(e=>`<div class="pop-ev"><b>${esc(e.n)}</b><br>${st.all?esc(dayName(e.d))+' · ':''}${e.t?esc(e.t)+' · ':''}${esc(priceText(e))}<br><a href="${esc(e.u)}" target="_blank" rel="noopener">${e.hl&&e.src!=='DOT Tix'?'Source':'Listing'}</a></div>`).join(''))
      .addTo(layer);
   });
   $('mapNote').textContent=unmapped?`${unmapped} of these ${rows.length} events have no usable location and appear in the list only.`:'';
@@ -306,7 +310,7 @@ function vevent(e){
   const L=['BEGIN:VEVENT','UID:'+e.id+'-'+e.d+'@detty-december-index','DTSTAMP:20261209T000000Z'];
   if(e.t){const s=utcStamp(e.d,e.t);let en=e.te?utcStamp(e.d,e.te):utcStamp(e.d,e.t,4);if(en<=s)en.setUTCDate(en.getUTCDate()+1);L.push('DTSTART:'+fmtZ(s),'DTEND:'+fmtZ(en));}
   else{const d=e.d.replace(/-/g,'');const nx=new Date(e.d+'T00:00:00Z');nx.setUTCDate(nx.getUTCDate()+1);L.push('DTSTART;VALUE=DATE:'+d,'DTEND;VALUE=DATE:'+nx.toISOString().slice(0,10).replace(/-/g,''));}
-  L.push('SUMMARY:'+icsEsc(e.n),'LOCATION:'+icsEsc(e.v+', Lagos'),'DESCRIPTION:'+icsEsc(priceText(e)+' (as listed on '+DATA.asof+'). Source: '+e.src+'. Check with the organiser before you travel. From the Detty December Index.'),'URL:'+e.u,'END:VEVENT');
+  L.push('SUMMARY:'+icsEsc(e.n),'LOCATION:'+icsEsc(e.v+', Lagos'),'DESCRIPTION:'+icsEsc(priceText(e)+' (as listed on '+e.rec+'). Source: '+e.src+'. Check with the organiser before you travel. From the Detty December Index.'),'URL:'+e.u,'END:VEVENT');
   return L;
 }
 function download(rows,name){
@@ -320,7 +324,7 @@ $('items').addEventListener('click',ev=>{const id=ev.target.dataset&&ev.target.d
 
 // subscriptions
 const base=location.href.replace(/[#?].*$/,'').replace(/index\.html$/,'').replace(/\/?$/,'/');
-const SUBS=[['all','All events',E.length],['headline','Headline shows only',E.filter(e=>e.src!=='Tix Africa').length],['island','Island',E.filter(e=>e.a==='Island').length],['mainland','Mainland',E.filter(e=>e.a==='Mainland').length],['beaches','Beaches, Badagry, Epe',E.filter(e=>e.a==='Badagry/Epe/beaches').length]];
+const SUBS=[['all','All events',E.length],['headline','Headline shows only',E.filter(e=>e.hl).length],['island','Island',E.filter(e=>e.a==='Island').length],['mainland','Mainland',E.filter(e=>e.a==='Mainland').length],['beaches','Beaches, Badagry, Epe',E.filter(e=>e.a==='Badagry/Epe/beaches').length]];
 $('subs').innerHTML=SUBS.map(([k,n,c])=>{const url=base+'calendars/'+k+'.ics';return `<div class="sub"><h3>${esc(n)}</h3><div class="small">${c} calendar entries</div>
   <div class="row"><a class="btn" href="${esc(url.replace(/^https?:/,'webcal:'))}">Subscribe</a><a class="btn ghost" href="calendars/${k}.ics" download>Download</a><button class="btn ghost" data-copy="${esc(url)}">Copy link</button></div></div>`;}).join('');
 $('subs').addEventListener('click',e=>{const u=e.target.dataset&&e.target.dataset.copy;if(u){navigator.clipboard.writeText(u).then(()=>{e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy link',1500);});}});
@@ -379,12 +383,12 @@ const F=[
   cav:`Start time as listed on Tix Africa. Headline shows are excluded because most press listings give no start time.`,
   chart:()=>hours(),src:'insights_counts.csv: I5-*'},
  {t:`The quiet nights are weekdays, and the long tail avoids headline nights`,
-  pts:[`The median night has <b>${I['I6-median']}</b> events. Six nights have 5 or fewer: Monday 21, Tuesday 22 and Tuesday 29 December, then 31 December, 1 and 2 January.`,
+  pts:[`The median night has <b>${I['I6-median']}</b> events. The quietest are 1 and 2 January (${perNight['2027-01-01'].size} and ${perNight['2027-01-02'].size}), then 29 and 31 December (${perNight['2026-12-29'].size} each), then Monday 21 and Christmas Day (${perNight['2026-12-21'].size} each).`,
        `On Monday 21 December, ${headNight['2026-12-21'].size} of the ${perNight['2026-12-21'].size} events are headline shows: Rhythm Unplugged, Lauryn Hill, Oxlade and Elite Fest. Smaller promoters left that night alone.`,
        `Saturday 19 December is the opposite: ${perNight['2026-12-19'].size} events, of which ${perNight['2026-12-19'].size-headNight['2026-12-19'].size} are small and mid-sized events.`,
        `The long tail clusters on two weekends: 18 to 20 December and 26 to 27 December.`],
-  read:`Small promoters schedule around the weekend, not around the headliners. That puts 40-plus small events against each other on 19 December, while a weekday like 22 December has two headline shows and three other events. For an attendee, the weekdays are the uncrowded nights. New Year's Eve looks quiet only because late listings haven't gone up yet.`,
-  cav:`Snapshot of listings on 8 December 2026. Christmas week and New Year counts will rise at the recount. This is a reading of the calendar, not advice to any promoter.`,
+  read:`Small promoters schedule around the weekend, not around the headliners. That puts ${perNight['2026-12-19'].size-headNight['2026-12-19'].size} small events against each other on 19 December, while Monday 21 December has ${headNight['2026-12-21'].size} headline shows and ${perNight['2026-12-21'].size-headNight['2026-12-21'].size} other events. For an attendee, the weekdays are the uncrowded nights. New Year's Eve looks quiet partly because late listings haven't gone up yet.`,
+  cav:`Listings recorded 8 to 12 December 2026 across nine sources. Christmas week and New Year counts will rise at the recount. This is a reading of the calendar, not advice to any promoter.`,
   chart:()=>nightsStack(),src:'insights_counts.csv: I6-*'},
  {t:`Lagos holds ${I['I7-lagos-share']} of Nigeria's December listings on one platform`,
   pts:[`Of <b>${n('I7-total')}</b> Tix Africa listings in Nigeria for the window, <b>${n('I7-Lagos')}</b> are in Lagos.`,

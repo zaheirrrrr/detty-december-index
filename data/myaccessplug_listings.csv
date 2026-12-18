@@ -1,0 +1,8 @@
+mp_id,event_name,event_date,venue,area,event_type,in_scope,price_ngn,listing_url,notes,date_recorded,recorded_by
+M001,THE VIBE OF THE YEAR,2026-12-16,"Queens Park Event Center, Oniru",Island,party,yes,10000,https://myaccessplug.com/events/the-vibe-of-the-year,,2026-12-12,Claude
+M002,omo BETTER Concert 8,2026-12-20,Agege Stadium,Mainland,concert,no: duplicate listing (headline row small-doctor),5000,https://myaccessplug.com/events/omo-better-concert-8,naira price kept as a tier on the headline row,2026-12-12,Claude
+M003,An Evening with Twinkle & the stars,2026-12-21,"Ibadan North East, Oyo",Unknown,party,no: venue outside Lagos State (Ibadan),3000,https://myaccessplug.com/events/an-evening-with-twinkle-the-stars,,2026-12-12,Claude
+M004,Rubies Fest 2026,2026-12-22,"Rubies Arena, 48 Akowonjo Road",Mainland,festival,yes,5000,https://myaccessplug.com/events/rubies-fest-2026,,2026-12-12,Claude
+M005,Samuel Banks All White Party,2026-12-22,Amore Garden,Island,party,yes,70000,https://myaccessplug.com/events/samuel-banks-all-white-party,,2026-12-12,Claude
+M006,District 69: The Lagos Circuit 2; Bad Santa,2026-12-24,Lagos (venue not shown),Unknown,party,yes,15000,https://myaccessplug.com/events/district-69-the-lagos-circuit-2-bad-santa,,2026-12-12,Claude
+M007,Ayobo Ipaja Dec 31st Countdown Party,2026-12-31,"St. Andrew Primary School, Ayobo Road, Ipaja",Mainland,party,yes,3000,https://myaccessplug.com/events/ipaja-ayobo-dec-31st-countdown-party,,2026-12-12,Claude
